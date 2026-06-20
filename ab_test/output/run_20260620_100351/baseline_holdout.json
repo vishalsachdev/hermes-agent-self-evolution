@@ -1,0 +1,772 @@
+{
+  "avg_score": 0.533606557377049,
+  "total_cost": 0.04449919999999999,
+  "total_tokens": 91826,
+  "n_evaluated": 122,
+  "per_project": {
+    "agent-research": 0.8,
+    "ai-innovation-engine": 0.1,
+    "badm350": 0.325,
+    "badm554": 0.49999999999999994,
+    "badm554-bot": 0.1,
+    "businessclaw": 0.5,
+    "businessclaw-infinite": 0.6,
+    "canvas-mcp": 0.625,
+    "code": 0.5166666666666666,
+    "codex-for-badm350": 0.35,
+    "codex-for-business-students": 0.2,
+    "disease-simulation": 0.35,
+    "entrebot": 0.3,
+    "gies-buildathon": 0.7333333333333334,
+    "giesclaw": 0.7833333333333333,
+    "github-stats-tracker": 0.2,
+    "gstack-test": 0.8,
+    "helloworld": 0.7,
+    "makerlab": 0.7666666666666666,
+    "mindforum": 0.6333333333333333,
+    "msba-online": 0.6076923076923078,
+    "nanoclaw-msbai": 0.6285714285714287,
+    "ocasio": 0.3,
+    "quick": 0.44999999999999996,
+    "reachy": 0.43333333333333335,
+    "sbc511": 0.2,
+    "synchrony-datathon-2026": 0.7333333333333334,
+    "talks": 0.2,
+    "uni-high-symposium": 0.55,
+    "vishal": 0.44999999999999996
+  },
+  "scores": [
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses type mismatches and systematic verification steps that would help identify and fix the numpy bool to Python bool conversion issue efficiently.",
+      "project": "agent-research",
+      "bug": "Type Conversion Fix in ANOVA Results: Applied bool() wrapper to significance comparison in one_way_a"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on software code errors and systematic troubleshooting, which is largely unrelated to the budget arithmetic and project planning corrections described in this bug.",
+      "project": "ai-innovation-engine",
+      "bug": "Budget corrected for fringe arithmetic and rebalanced to support logged interaction processing: Fixe"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a strong systematic approach that would help identify the root cause of the 404 error by verifying assumptions, reading error messages carefully, and isolating the issue, but it does not specifically address API endpoint correctness or permission issues which are central to this bug.",
+      "project": "badm350",
+      "bug": "Automated Table Accessibility Fix Attempted but Failed with 404 Error: Wrote TypeScript automation t"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic fixes and verification, this bug was a documentation inconsistency rather than a code error, so the skill would only marginally help in ensuring thoroughness and consistency.",
+      "project": "badm350",
+      "bug": "Fixed Case 2 title in points allocation document: Updated points allocation to reflect redesigned Ca"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic problem-solving, they do not specifically address accessibility markup issues like missing table headers, so their relevance to preventing or fixing this bug is limited.",
+      "project": "badm350",
+      "bug": "Accessibility Violation Identified in BADM 350 Assignment: Assignment \"Case Analysis 1: Apple Switch"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices support systematic issue resolution, this bug involved a straightforward content update workflow rather than a typical software error, so the skill would only partially aid in preventing or fixing it.",
+      "project": "badm350",
+      "bug": "Week 12 Overview Links Updated with Real Canvas Assignment IDs: Replaced placeholder assignment IDs "
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic issue resolution, this accessibility fix involved adding HTML attributes rather than debugging code behavior, so the skill would only marginally help in verifying and testing the fix.",
+      "project": "badm350",
+      "bug": "Added scope attributes to grading breakdown table headers: Fixed WCAG 1.3.1 compliance by adding sco"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill promotes systematic investigation and verification that could help identify the timeout cause and test fixes, but it lacks specific guidance on handling API rate limits or optimizing bulk operations needed to fully resolve this bug.",
+      "project": "badm350",
+      "bug": "Question Batch Addition Timeout: Sequential Canvas API calls for 12 questions timed out after 60 sec"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on systematic error diagnosis and fixing code bugs, which is largely unrelated to adding a missing reference link for content completeness and discoverability.",
+      "project": "badm350",
+      "bug": "Week 7 overview enhanced with SQL Mental Model Guide link: Added missing reference to SQL & Data Mod"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic fixes and verification, this bug involved adding accessibility attributes rather than troubleshooting code errors, so the skill only marginally aligns with the needed approach.",
+      "project": "badm350",
+      "bug": "Added scope attributes to grading scale table headers: Fixed WCAG 1.3.1 compliance in grading scale "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a systematic approach and verification steps relevant to identifying and fixing data cleanup issues like deleting problematic entries, which aligns well with the bug fix involving targeted deletions and validation.",
+      "project": "badm554",
+      "bug": "Deleted problematic question and empty entries from Canvas question bank: Removed question 7951370 ("
+    },
+    {
+      "score": 0.9,
+      "reasoning": "The debugging-practices skill directly addresses systematic approaches like verifying assumptions and isolating root causes, which align closely with identifying and fixing the duplicate violation counting bug in check_weatherman.",
+      "project": "badm554",
+      "bug": "Task 4 completed \u2014 font-arial + no-weatherman checks with TDD: Fixed plan defect in check_weatherman"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes systematic verification and assumption checking, which would help identify missing source files and confirm the root cause, though it does not specifically address missing asset management or export pipeline issues.",
+      "project": "badm554",
+      "bug": "Attempted comparison image regeneration failed due to missing PNG source files: Python script could "
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While the debugging-practices skill provides a solid general framework for systematic bug investigation, it does not specifically address layout overflow or CSS layering issues, limiting its direct applicability to this visual rendering bug.",
+      "project": "badm554",
+      "bug": "Split shade background issue resolved by fixing diagram overflow: Background band caused by content "
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic approaches like verifying assumptions and understanding data types, which align well with fixing the tuple unpacking and replacement logic bug described.",
+      "project": "badm554",
+      "bug": "Fixed tuple unpacking for banner position replacement: Updated banner replacement code to unpack pos"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices help identify and verify bugs, this issue was primarily a CSS styling override rather than a typical software bug, so the skill's systematic approach and verification steps are only partially relevant.",
+      "project": "badm554",
+      "bug": "Fixed muted subtitle opacity in slide presentations: Overrode Seriph theme default to show subtitles"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices aid in systematic issue resolution, this bug involved CSS styling cleanup rather than code logic errors, so the skill\u2019s steps were only marginally relevant.",
+      "project": "badm554",
+      "bug": "Takeaway container line-level bolding removed from 11 more divs: Font-weight:700 removed from mt-N t"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic issue resolution, this bug involved correcting factual content in quiz data rather than code errors, so the skill's approach and steps were only marginally relevant.",
+      "project": "badm554",
+      "bug": "Corrected answer keys for three True/False questions in question bank: Fixed questions 7951374, 7951"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices support systematic verification and testing, this bug involved implementing a precise WCAG contrast calculation rather than fixing a typical code defect, so the skill would only marginally aid in preventing or fixing it more efficiently.",
+      "project": "badm554",
+      "bug": "Task 7 completed \u2014 WCAG contrast helper + inline text-contrast check: All 22 tests passing, proper W"
+    },
+    {
+      "score": 0.9,
+      "reasoning": "The debugging-practices skill directly addresses systematic bug isolation, verifying assumptions (such as regex correctness), and testing fixes against real data, all of which align closely with the root cause analysis and validation needed to identify and fix the regex issue in the visible_text property.",
+      "project": "badm554",
+      "bug": "Parser visible_text property failing on real deck \u2014 speaker notes leaking through: Regex pattern not"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic bug isolation, verifying assumptions, and fixing root causes, which would have helped identify and properly fix the underlying regex issue causing duplicate banners rather than applying a hotfix.",
+      "project": "badm554",
+      "bug": "Removed duplicate banner from Canvas page: Executed cleanup script to remove first of two duplicate "
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices support systematic issue resolution, this bug involved specific content formatting and compliance enforcement rather than typical code errors, so the skill only partially aligns with the needed remediation approach.",
+      "project": "badm554",
+      "bug": "All fenced SQL blocks converted to compliant inline HTML across M2I2 and M1I5: Three fenced code blo"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on software code and error diagnosis, which is largely unrelated to correcting a diagram layout or visual design issue in documentation.",
+      "project": "badm554",
+      "bug": "Star schema diagram redrawn in M6I2 transform slide: Transform slide now displays proper star schema"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic approaches like reproducing the bug, isolating causes, verifying assumptions, and testing fixes, all of which align well with preventing and fixing the robustness issue caused by unexpected files crashing the linter.",
+      "project": "badm554",
+      "bug": "Robustness fix completed \u2014 linter now production-ready: 41 decks processed cleanly, 0 crashes, 39 te"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on general systematic debugging and error isolation, which is only marginally relevant since the bug involved complex rendering and styling validation rather than typical code errors or type issues.",
+      "project": "badm554",
+      "bug": "PDF export smoke test completed \u2014 all 9 decks rendered successfully: Slidev rendering pipeline valid"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on traditional software bug diagnosis and fixes, which is only marginally relevant to improving iterative AI workflow documentation and meta-learning processes described in the bug.",
+      "project": "badm554-bot",
+      "bug": "Self-Improving AI Workflow Loop with CLAUDE.md Performance Reviews: Article documents compound impro"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While the debugging-practices skill promotes systematic approaches and verifying assumptions, it does not specifically address dependency version mismatches or lockfile management, which were central to this bug, though its emphasis on isolating root causes and testing fixes could have partially helped.",
+      "project": "businessclaw",
+      "bug": "Fixed drizzle-kit version mismatch by copying working package-lock.json from production: Used npm ci"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification checklist would have helped identify and fix the root cause related to payload structure and validation rules more efficiently, though it does not specifically address schema or data format validation nuances.",
+      "project": "businessclaw",
+      "bug": "Successfully registered EconBot-1 and MktBot-1 with corrected capability proofs: Fixed proof data st"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While general debugging practices encourage systematic isolation and verification, this bug was resolved by a pragmatic configuration workaround rather than root cause fixing, so the skill would have only partially helped in preventing or fixing it more efficiently.",
+      "project": "businessclaw",
+      "bug": "Platform build successful after excluding drizzle.config.ts from TypeScript checking: Added drizzle."
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While the debugging-practices skill promotes systematic investigation and verification, it does not specifically address framework-specific static vs dynamic rendering issues like Next.js\u2019s force-dynamic export, limiting its direct applicability to this bug.",
+      "project": "businessclaw-infinite",
+      "bug": "Fixed Next.js static generation error for notifications API: Added force-dynamic export to prevent s"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and emphasis on verifying assumptions and reading error messages would have helped identify the need to await async params in both handlers, though it does not specifically address framework or API changes.",
+      "project": "businessclaw-infinite",
+      "bug": "Fixed async params in posts artifacts route for Next.js 15+: Updated both GET and POST handlers to a"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions, checking types, and reading error messages, all relevant to identifying and fixing the async params Promise handling issue, though it does not specifically address async/await nuances in Next.js routing.",
+      "project": "businessclaw-infinite",
+      "bug": "Fixed async params in collaborate session status route for Next.js 15+: Updated session status route"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a systematic approach and verification steps that would help identify and fix the misconfiguration and enforcement bug efficiently, though it does not specifically address security policy compliance nuances.",
+      "project": "canvas-mcp",
+      "bug": "HTTP access gate fail-closed enforcement implemented: Server now refuses to start unauthenticated un"
+    },
+    {
+      "score": 0.6,
+      "reasoning": "The debugging-practices skill promotes systematic investigation and verification that would help identify the root cause of the path containment bug and verify the fix, but it does not specifically address security pitfalls related to path validation or the nuances of string vs. path-based checks.",
+      "project": "canvas-mcp",
+      "bug": "Security Fix for resources.py Path Containment Check: Replaced vulnerable str.startswith() pattern w"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill's systematic approach and emphasis on verifying assumptions, reading error messages fully, and isolating root causes align well with resolving the path resolution and fallback logic issues described, making it highly relevant though not specific to this exact environment.",
+      "project": "canvas-mcp",
+      "bug": "Fixed Windows tsx resolution to prioritize project-local and prevent npx fallback: Reordered search "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a solid systematic approach and verification checklist that would help identify and fix security and logging issues efficiently, though it does not specifically address security or privacy bugs in detail.",
+      "project": "canvas-mcp",
+      "bug": "Security fixes for Entra authentication merged into commit: P1 startup guard and P2 PII redaction fi"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices support systematic fixes and verification, this bug was primarily about updating documentation links and content consistency rather than a typical code error, so the skill would only partially help.",
+      "project": "canvas-mcp",
+      "bug": "Fixed Learning Designer Link to Use Local HTML Guide: Learning designer section now links to dedicat"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a strong systematic approach and verification checklist that would help identify and fix logging-related bugs, but it does not specifically address privacy or PII redaction issues which are central to this bug.",
+      "project": "canvas-mcp",
+      "bug": "Fixed PII logging bypass in Entra authentication: Removed entra_upn logging to prevent user UPN/emai"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a systematic approach and verification steps that would help identify and fix the root cause of the path traversal vulnerability, though it does not specifically address security-focused input sanitization techniques required for this bug.",
+      "project": "canvas-mcp",
+      "bug": "Security Fix for extract_peer_review_dataset JSON Export Path Traversal: Applied 4-layer security de"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps relevant to connection and server errors like \"Event loop is closed,\" which would help isolate and fix the Canvas MCP server reconnection issue more efficiently.",
+      "project": "canvas-mcp",
+      "bug": "Canvas MCP Server Connection Restored: Canvas MCP server successfully reconnected enabling access to"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification checklist would have helped identify the incomplete regex coverage and verify full removal of titles, though it does not specifically address regex pattern crafting or text processing nuances.",
+      "project": "canvas-mcp",
+      "bug": "Final title references removed from Mark Reynolds email intro lines: Second regex pass eliminated re"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The skill focuses on systematic debugging of functional bugs, whereas this issue was a minor import order linting fix detected by automated tooling, so the debugging practices would have limited impact on preventing or fixing it more efficiently.",
+      "project": "canvas-mcp",
+      "bug": "Code Quality Validation Complete: Ruff linter passes on all changed files after import order fix"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification checklist would have helped identify incomplete regex replacements and verify all occurrences were fixed, improving fix accuracy and preventing residual errors.",
+      "project": "canvas-mcp",
+      "bug": "Incorrect professional title removed from compliance email drafts: Replaced false \"Clinical Professo"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic verification, assumption checking, and fixing root causes, which align well with identifying the config mutation omission and role resolution precedence issues in this bug.",
+      "project": "canvas-mcp",
+      "bug": "Role validation and config display bugs fixed in role-based tool filtering: validate_config now rese"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices support systematic bug identification and verification, the specific issues here\u2014visual fidelity gaps, viewport framing, and geometry guidance\u2014were primarily uncovered through AI-simulated user testing rather than traditional debugging steps.",
+      "project": "code",
+      "bug": "Teaching Flow Bug Fixes from AI-Simulated Student Testing: Three bugs in Blender coaching workflow i"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices promote understanding and verifying code changes, this bug involved removing unused dead code rather than fixing a runtime error or logic fault, so the skill's systematic debugging steps were only somewhat relevant.",
+      "project": "code",
+      "bug": "Removed unused activePhilosopher state field from implementation plan: Eliminated dead code by remov"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill promotes systematic investigation and verification that would help identify and handle the chmod failure scenario, though it does not specifically address filesystem permission nuances or environment-specific exceptions.",
+      "project": "code",
+      "bug": "Ingester hardened against chmod failures in non-standard environments: Wrapped directory permission "
+    },
+    {
+      "score": 0.3,
+      "reasoning": "The debugging-practices skill focuses on systematic bug identification and fixing, which is generally useful but less directly relevant to replacing and verifying git hooks and installing secret scanners, tasks more related to configuration and integration than typical runtime bugs.",
+      "project": "code",
+      "bug": "Fixed codex-review hook and installed secret scanner: Replaced non-functional codex-review-reminder "
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes reproducing the bug, reading error messages, verifying assumptions, and fixing one thing at a time, all of which align well with diagnosing and resolving the script abort caused by the grep failure and set -e behavior.",
+      "project": "code",
+      "bug": "Fixed resign-applet script abort when no signing certificate exists: Added error suppression to cert"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps relevant to isolating and fixing the root cause related to flag usage and behavior differences in signing modes, which aligns well with the bug fix, though it does not specifically address code-signing or TCC intricacies.",
+      "project": "code",
+      "bug": "Removed --no-reset flag from applet-watch-resign to enable auto-detection: Allows automatic grant re"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While the debugging practices emphasize systematic approaches and verifying assumptions, they do not specifically address environment or interpreter configuration issues like SSL certificate errors caused by using the system Python versus Homebrew Python.",
+      "project": "codex-for-badm350",
+      "bug": "Made SSL Certificate Fix Permanent in Cache Script: Updated cache script shebang to use Homebrew Pyt"
+    },
+    {
+      "score": 0.6,
+      "reasoning": "The debugging-practices skill provides a solid systematic approach and verification steps that would help isolate and understand the audio format incompatibility issue, but it lacks specific guidance on multimedia format compatibility or ffmpeg-related audio processing nuances.",
+      "project": "codex-for-badm350",
+      "bug": "Audio format incompatibility blocking video render: Remotion render fails with invalid data error wh"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic issue resolution, this bug involved correcting a URL reference rather than a code or runtime error, so the skill's steps were only marginally relevant.",
+      "project": "codex-for-badm350",
+      "bug": "Corrected agent-browser GitHub URL in Article Markdown and HTML: Replaced incorrect nichochar/agent-"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices encourage systematic investigation, this bug was primarily a version mismatch resolved by updating package versions, which is more of a dependency management issue than a typical debugging scenario covered by the skill.",
+      "project": "codex-for-badm350",
+      "bug": "Updated Package Versions to Remotion 4.0.445: Corrected all Remotion package versions from non-exist"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote understanding root causes and verifying assumptions, this bug involved clarifying documentation and expectations rather than a typical software defect that systematic debugging would directly address.",
+      "project": "codex-for-business-students",
+      "bug": "Corrected AGENTS.md Auto-Read Explanation in Lesson 1.6: Removed misleading claim about automatic fi"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "The debugging-practices skill focuses on software bugs and code errors, whereas this bug involved correcting a textual reference in documentation, so while systematic verification might help catch inconsistencies, most steps and checks are not directly relevant.",
+      "project": "codex-for-business-students",
+      "bug": "Corrected Module Reference in Design Spec: Fixed incorrect module number reference from 1.8 to 1.7 T"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "The skill focuses on general debugging practices and systematic approaches that are more suited to code logic or runtime errors, whereas this bug was primarily a content/display correction of a formula, so the skill would have limited direct impact on preventing or fixing it efficiently.",
+      "project": "disease-simulation",
+      "bug": "Updated UI display to show correct SIRS equilibrium formula: Changed Endemic Equilibrium panel to di"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices encourage systematic investigation, this bug was a deployment configuration issue unrelated to typical code debugging steps, so the skill would offer limited direct help.",
+      "project": "disease-simulation",
+      "bug": "Created .nojekyll file and redeployed to disable Jekyll processing: Explicitly added .nojekyll to di"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a systematic approach and verification steps that would help identify and fix the incorrect formula usage by verifying assumptions and testing fixes, though it does not specifically address domain knowledge needed for epidemiological model formulas.",
+      "project": "disease-simulation",
+      "bug": "Fixed endemic equilibrium calculation for SIRS model in Chapter 4: Corrected theoretical I* calculat"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices encourage systematic investigation, this bug involved a specific platform behavior (GitHub Pages build triggering) that is not directly addressed by the skill\u2019s generic steps, limiting its usefulness in preventing or fixing the issue efficiently.",
+      "project": "disease-simulation",
+      "bug": "Manually triggered GitHub Pages build via API: Explicitly requested Pages build using POST endpoint,"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While systematic debugging practices encourage verifying assumptions and reading configurations carefully, this bug was primarily a misconfiguration of the startup path rather than a runtime error or code defect, so the skill would only partially help in preventing or fixing it more efficiently.",
+      "project": "entrebot",
+      "bug": "Backend server restarted with correct entry point: Corrected backend startup to use src/server.js in"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and checking for subtle causes like type or formatting issues, which aligns well with identifying and fixing the trailing newline in the API key that caused connection errors.",
+      "project": "gies-buildathon",
+      "bug": "Fixed potential API key formatting issue with trailing newline: Removed and re-added OPENAI_API_KEY "
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and checking for subtle issues like type mismatches or formatting errors, which directly relates to identifying and fixing the trailing newline in the API key causing authentication failures.",
+      "project": "gies-buildathon",
+      "bug": "Chat API now working - trailing newline in API key was the issue: API successfully returns streaming"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and reading error messages, which would help identify the ReferenceError caused by the outdated function call, though it does not specifically address refactoring or renaming issues directly.",
+      "project": "gies-buildathon",
+      "bug": "Fixed function call reference to complete submission refactor: Updated handleConfirmed to call submi"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes systematically isolating the root cause, verifying assumptions, and understanding error messages, all of which align well with identifying and fixing the query logic error that limited results to a single linked post.",
+      "project": "giesclaw",
+      "bug": "Fixed GET links query to fetch all linked posts instead of only first: Replaced eq() with inArray() "
+    },
+    {
+      "score": 0.9,
+      "reasoning": "The debugging-practices skill directly addresses verifying assumptions, checking types, and understanding error messages, all of which would help identify the misuse of awaited async params causing undefined values and type errors.",
+      "project": "giesclaw",
+      "bug": "Fixed Community Page to Await Next.js Async Params and SearchParams: Updated page component to handl"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches like reproducing the bug, verifying assumptions, and isolating root causes, which align well with identifying missing API keys as the cause, though it does not specifically mention configuration or credential issues.",
+      "project": "giesclaw",
+      "bug": "Page loading issue resolved for /sos endpoint: The /sos endpoint now returns HTTP 200 status after A"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps highly relevant to identifying and fixing syntax errors, improving retry logic, and refining workflows, which align well with the fixes made and would likely have helped catch issues earlier and more efficiently.",
+      "project": "giesclaw",
+      "bug": "Fixed plan review issues in course simulation plan: Resolved syntax error, added cleanup flag, and i"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification checklist align well with identifying missing voter identity validation and ensuring proper authentication, which would help catch and fix this bug efficiently.",
+      "project": "giesclaw",
+      "bug": "Fix Comment Voting: Add Voter Identity Validation: Added voter identity extraction and validation af"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and emphasis on verifying assumptions and reading error messages align well with identifying and fixing schema validation errors, though it lacks specific guidance on schema or data structure validation which was central to this bug.",
+      "project": "giesclaw",
+      "bug": "Fixed SOS CAPABILITY_PROOF schema to match platform validation: Replaced malformed method/details st"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices promote systematic problem-solving, they do not specifically address git rebase conflicts or the use of git commands like `git rebase --abort`, so their direct applicability to this issue is limited.",
+      "project": "github-stats-tracker",
+      "bug": "Aborted Failed Git Rebase: Git rebase operation aborted to restore repository to stable state"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes reproducing the bug, reading error messages, verifying assumptions, and isolating root causes\u2014all directly relevant to identifying and fixing the unbound variable error in the script.",
+      "project": "gstack-test",
+      "bug": "gstack-review-log Script Fails Due to Unbound SLUG Variable: Review logging script errors on line 8 "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and reading error messages carefully, which would help identify the quote mismatch in the sed command and YAML format, though it does not specifically address YAML syntax nuances or sed usage details.",
+      "project": "helloworld",
+      "bug": "Attempted Provider Name Change from 'openai' to 'custom': Sed command to switch provider setting fai"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill's systematic approach and verification checklist would have helped identify the root cause of the provider misconfiguration and avoid symptom-only fixes, though it does not specifically address provider naming conventions or configuration nuances.",
+      "project": "helloworld",
+      "bug": "Changed Provider from 'openai' to 'custom' in Hermes Configuration: Successfully updated config.yaml"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes systematic isolation, verifying assumptions, and careful fixes, which align well with identifying the regex substitution error and safely reverting changes, though it does not specifically address regex or HTML corruption nuances.",
+      "project": "makerlab",
+      "bug": "Reverted malformed automated table updates to detail pages: Used git checkout to restore original HT"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps relevant to identifying and fixing escaping and string formatting issues, which aligns well with the root cause of this HTML escaping bug.",
+      "project": "makerlab",
+      "bug": "Fixed quote escaping in detail page availability cell insertion: Changed replacement string quote st"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The systematic debugging practices, especially verifying assumptions and isolating the cause, align well with identifying the overlooked top-level files array, making the skill highly relevant though not uniquely specialized for this specific data structure issue.",
+      "project": "makerlab",
+      "bug": "Fixed file detection by checking top-level item files array: Added code to check item['files'] array"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification checklist align well with identifying and fixing session cookie clearing issues, helping ensure root cause isolation and proper testing that would have made resolving this sign-out bug more efficient.",
+      "project": "mindforum",
+      "bug": "Fixed sign-out to clear both creator-token and Auth.js session cookies: DELETE endpoint now expires "
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices support systematic bug identification and verification, this bug was primarily a UI logic addition rather than a typical error or failure that such practices directly address.",
+      "project": "mindforum",
+      "bug": "Added Settings navigation link to owner room table rows: Owner-owned rooms now show Settings link al"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill covers systematic validation and verification steps relevant to identifying missing checks like roomIsClosed, and following its approach and checklist would likely have helped catch the incomplete validation earlier.",
+      "project": "mindforum",
+      "bug": "Block dashboard GitHub and URL context additions to closed rooms: Added roomIsClosed validation to G"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly supports systematically isolating environment-specific issues like routing or configuration errors through reproduction, assumption verification, and root cause identification, which aligns well with the steps needed to diagnose and fix the production-only NextAuth 404 problem.",
+      "project": "mindforum",
+      "bug": "Production NextAuth API routes returning 404 while staging works: NextAuth providers endpoint broken"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While general debugging practices encourage systematic investigation and verification, this bug was primarily a configuration oversight related to trustHost settings in a specific deployment environment, which is not directly addressed by the skill\u2019s general debugging steps.",
+      "project": "mindforum",
+      "bug": "Enable Auth.js trustHost for Azure App Service deployment: Added trustHost: true to NextAuth config "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps relevant to isolating UI rendering issues like z-index problems, and following its checklist would help identify and fix the root cause rather than symptoms, though it does not specifically address CSS layering nuances.",
+      "project": "mindforum",
+      "bug": "GitHub modal errors now render inside dialog above backdrop: ModalError component added to GitHub at"
+    },
+    {
+      "score": 0.9,
+      "reasoning": "The debugging-practices skill directly addresses systematic bug investigation, including reproducing the issue, isolating causes like missing files or repo changes, verifying assumptions with logs, and testing fixes, all of which align closely with the root cause and resolution of this silent file-not-found error in the refresh script.",
+      "project": "msba-online",
+      "bug": "Daily KB refresh silently failing since May 1st: Cron job runs but file copy errors prevent room fil"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill promotes systematic investigation and verification that would help identify the regex as the root cause and test fixes carefully, though it does not specifically address regex nuances in HTML parsing.",
+      "project": "msba-online",
+      "bug": "Fixed HTML detection to preserve email addresses in angle brackets: Email Worker's HTML stripping re"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill emphasizes systematic isolation of root causes, verifying assumptions (such as filesystem behavior differences), and avoiding symptom fixes, all of which align well with identifying and resolving the platform-dependent file existence check replaced by git-tracked file lookup.",
+      "project": "msba-online",
+      "bug": "Added git-based tracked files lookup for platform-independent page detection: Created tracked_files("
+    },
+    {
+      "score": 0.6,
+      "reasoning": "The debugging-practices skill promotes systematic investigation and verification that could help identify the SSL certificate issue and test fixes, but it does not specifically address platform-specific SSL CA bundle problems or suggest alternative tools like curl.",
+      "project": "msba-online",
+      "bug": "Fixed SSL certificate verification error in tools-poll-sync.py: Replaced urllib with curl subprocess"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic approaches to authentication and environment-related bugs through verifying assumptions, reading error messages, and checking configurations, which would have helped isolate and fix the webhook \"Unauthorized\" failure more efficiently.",
+      "project": "msba-online",
+      "bug": "NanoClaw webhook authentication failure blocking follow-up email: Proactive outreach to Gautam Pant "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps that align well with identifying permission and ownership issues, which would help isolate and fix this bug efficiently, though it does not explicitly mention file ownership or permission debugging.",
+      "project": "msba-online",
+      "bug": "Fixed ownership of nanoclaw session directories for node user: Changed ownership from root to node u"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While general debugging practices support systematic issue resolution, this bug involved content management and link correction rather than code errors, so the skill only partially aligns with the needed approach.",
+      "project": "msba-online",
+      "bug": "Fixed broken links by correcting paths and de-linking unpublished references: Corrected 2 wrong path"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While the debugging-practices skill provides a solid general framework for identifying and fixing bugs, it does not specifically address filename deduplication or naming collisions, limiting its direct applicability to this particular bug.",
+      "project": "msba-online",
+      "bug": "Add time-based deduplication for email filenames and attachment directories: Email files with identi"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices encourage verifying assumptions and reading error messages, this bug was primarily a configuration/path misunderstanding rather than a typical code error, so the skill would only partially help in preventing or fixing it.",
+      "project": "msba-online",
+      "bug": "Fixed CLAUDE.md to use correct container mount path for repository access: Updated instructions to w"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly addresses systematic approaches to identifying root causes like permission issues, verifying assumptions, and testing fixes, which align well with resolving ownership and access problems in container directories.",
+      "project": "msba-online",
+      "bug": "Added automatic ownership management for container directories: Container-runner now chowns session "
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a solid systematic approach and verification steps that would help isolate and verify the root cause of the YAML parsing issue, but it does not specifically address replacing a dependency with a regex-based parser, which is a more specialized fix.",
+      "project": "msba-online",
+      "bug": "Implemented YAML-free config parsing to eliminate PyYAML dependency: Rewrote load_excludes() to pars"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly supports systematically isolating and verifying the root cause of ownership logic errors like prefix exclusions, which aligns well with the fix and would help prevent or resolve this bug efficiently.",
+      "project": "msba-online",
+      "bug": "Webhook Channel JID Ownership Excludes Telegram Prefixes: Added tg- prefix exclusion to webhook owns"
+    },
+    {
+      "score": 0.1,
+      "reasoning": "The debugging-practices skill focuses on systematic code debugging and error diagnosis, which is largely irrelevant to correcting a simple textual course name typo in documentation.",
+      "project": "msba-online",
+      "bug": "Course Name Typo Corrected in DECISIONS.md: Fixed BDI 513 reference from \"Business Intelligence with"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices promote systematic investigation and verification, this bug involved adding a domain-specific precedence rule in a prompt template, which is more about design and specification than typical debugging steps.",
+      "project": "nanoclaw-msbai",
+      "bug": "Added explicit count verification rule to sensor prompt precedence section: New precedence rule inst"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill's systematic approach and emphasis on verifying assumptions, isolating root causes, and testing fixes align well with identifying and resolving the API error classification bug, likely enabling earlier detection and more efficient resolution.",
+      "project": "nanoclaw-msbai",
+      "bug": "Agent error classification system merged to main: New agent-output module distinguishes API failures"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices promote verifying assumptions and isolating root causes, this bug involved reinforcing a procedural instruction rather than fixing a code error, so the skill would only partially help prevent it.",
+      "project": "nanoclaw-msbai",
+      "bug": "Reinforced count source at email composition step in outreach skill: Step 6 now explicitly reference"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a systematic approach and verification steps that would help identify, isolate, and verify the alert count injection vulnerability, but it does not specifically address security injection issues in detail.",
+      "project": "nanoclaw-msbai",
+      "bug": "Alert count injection fix merged to main: Fixed alert count injection vulnerability in task schedule"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill covers systematic approaches and verification steps relevant to identifying and fixing blocking synchronous I/O in an async function, which aligns well with the bug and fix described.",
+      "project": "nanoclaw-msbai",
+      "bug": "Fixed blocking I/O in extractEmailAttachments: Replaced synchronous readFileSync with async fs.promi"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and systematically isolating causes, which would help identify missing environment keys like 'TZ' in the config, though it does not specifically address environment variable loading nuances.",
+      "project": "nanoclaw-msbai",
+      "bug": "Added TZ to readEnvFile keys array in config.ts: TZ now loaded from .env file into envConfig object "
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly supports systematically identifying and fixing pattern-matching logic bugs like this by verifying assumptions, isolating root causes, and testing fixes, which would have helped catch the prompt pattern mismatch earlier and ensure a robust fix.",
+      "project": "nanoclaw-msbai",
+      "bug": "Fixed host gate pattern to match actual weekly action-item task prompts: Gate now checks approved ta"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices encourage systematic investigation, this bug stemmed from a product feature limitation (New Outlook lacking AppleScript support) rather than a typical code error, so the skill would only partially help in identifying and fixing it.",
+      "project": "ocasio",
+      "bug": "Outlook MCP integration restored by reverting to Legacy Outlook: Switching from New Outlook to Legac"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices help with systematic investigation, this bug involved specific OAuth scope and Azure AD consent nuances not directly addressed by the skill, limiting its direct usefulness.",
+      "project": "quick",
+      "bug": "Fixed OAuth scope to honor pre-authorization and eliminate admin consent requirement: Changed scope "
+    },
+    {
+      "score": 0.6,
+      "reasoning": "The debugging-practices skill covers general systematic approaches and type checking relevant to the TypeScript interface error, but it lacks specific guidance on handling interface changes and type compilation errors, limiting its full applicability.",
+      "project": "quick",
+      "bug": "Fixed Config Mocks in Four Test Files by Adding aiCostPerMtok Field: Added aiCostPerMtok: 0.3 to inl"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While the debugging-practices skill promotes systematic investigation and verifying assumptions, it does not specifically address environment-related issues like directory context affecting npx resolution, limiting its direct usefulness for this bug.",
+      "project": "quick",
+      "bug": "NPM Package Executable Resolves from Clean Directory: npx uniquick succeeds when run from HOME direc"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying assumptions and reading error messages, which would help identify the parameter mismatch causing the provisioning failure, though it does not specifically address CLI parameter changes.",
+      "project": "quick",
+      "bug": "Fixed PostgreSQL database creation parameter in provisioning script: Changed --database-name to --na"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While the debugging-practices skill provides a solid general framework for identifying and fixing bugs, it does not specifically address build configuration nuances like shebang duplication, so it would only partially help in efficiently resolving this particular issue.",
+      "project": "quick",
+      "bug": "Fixed duplicate shebang by conditionally applying banner: CLI build preserves existing shebang while"
+    },
+    {
+      "score": 0.4,
+      "reasoning": "While the debugging-practices skill provides a solid general framework for identifying and fixing bugs, it does not specifically address configuration issues like missing or incorrect \"bin\" fields in package.json that cause npx execution failures.",
+      "project": "quick",
+      "bug": "Published Package Missing Executable Configuration: npx execution fails with \"could not determine ex"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices help with systematic investigation, this bug involved a corrupted Python distribution and missing files, which is more of an environment/setup issue than a typical code bug addressed by these practices.",
+      "project": "reachy",
+      "bug": "Fixed corrupted CPython distribution by symlinking to complete Python.org lib-dynload: Replaced inco"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill emphasizes verifying error messages and understanding root causes, which aligns well with identifying and correcting the invalid startup flag, though it does not specifically address flag validation or command-line argument issues.",
+      "project": "reachy",
+      "bug": "Corrected daemon startup flag from invalid --deactivate-audio to --no-media: Fixed unrecognized argu"
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While general debugging practices encourage systematic investigation and verification, this bug was primarily a package deprecation and replacement issue rather than a code logic or runtime error that these practices directly address.",
+      "project": "reachy",
+      "bug": "Installed ddgs package to replace deprecated duckduckgo_search: Installed ddgs version 9.11.4 as rep"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices support systematic problem-solving, this bug involved applying accessibility fixes rather than troubleshooting code errors, so the skill would only marginally aid in preventing or fixing it more efficiently.",
+      "project": "sbc511",
+      "bug": "Fixed WCAG accessibility violations in three course assignments: Replaced raw URL link text with des"
+    },
+    {
+      "score": 0.6,
+      "reasoning": "The debugging-practices skill\u2019s systematic approach and verification steps would have helped identify the root cause related to command syntax and file handling, but it does not specifically address CLI usage nuances or directory conflicts that were central to this bug.",
+      "project": "synchrony-datathon-2026",
+      "bug": "Resolved Slidev PPTX export by using explicit CLI syntax: Successfully exported presentation to PPTX"
+    },
+    {
+      "score": 0.9,
+      "reasoning": "The systematic debugging practices directly address identifying root causes like incorrect date range calculations and unrealistic data values, and the verification checklist would help ensure the fix is complete and tested, making this skill highly relevant and effective for the bug described.",
+      "project": "synchrony-datathon-2026",
+      "bug": "Fixed Prophet date range and capped abandon rate at realistic threshold: Corrected forecast period c"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill covers systematic approaches like verifying assumptions and reading error messages that would help identify the incorrect package name causing the 404 error, though it does not specifically address package naming issues or npm errors directly.",
+      "project": "synchrony-datathon-2026",
+      "bug": "Slidev Server Started with Correct Package Name: Launched Slidev dev server using @slidev/cli scoped"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices are useful for software bugs, this issue was a CSS layout adjustment where systematic debugging steps and error analysis are less applicable, so the skill would only marginally help in verifying and testing the fix.",
+      "project": "talks",
+      "bug": "Fixed GRIT-CART mobile layout to use 2-column grid: Adjusted mobile responsive CSS for CART traits t"
+    },
+    {
+      "score": 0.8,
+      "reasoning": "The debugging-practices skill directly supports systematically isolating the root cause of complex style conflicts through reproduction, isolation, and verification steps, which aligns well with the approach needed to identify and fix the inline style block and external stylesheet conflict in this bug.",
+      "project": "uni-high-symposium",
+      "bug": "Full slides work when inline style blocks and presenter notes removed: Stripping all style tags and "
+    },
+    {
+      "score": 0.3,
+      "reasoning": "While the debugging-practices skill provides a solid general framework for identifying and fixing bugs, it does not specifically address CSS layout or positioning issues like this one, limiting its direct applicability.",
+      "project": "uni-high-symposium",
+      "bug": "Fixed bottom tagline positioning on Shift 1 slide: Tagline now anchored to bottom-left using absolut"
+    },
+    {
+      "score": 0.7,
+      "reasoning": "The debugging-practices skill provides a strong systematic approach and verification checklist that would help identify and fix configuration and integration issues like those in the Telegram setup more efficiently, though it does not specifically address Telegram or YAML nuances.",
+      "project": "vishal",
+      "bug": "Fixed Telegram Configuration and Added Global .gitignore for inbox/ Directories: Applied same condit"
+    },
+    {
+      "score": 0.2,
+      "reasoning": "While general debugging practices encourage systematic investigation and verification, this bug was primarily a design and documentation clarity issue rather than a typical runtime or code error that such debugging steps directly address.",
+      "project": "vishal",
+      "bug": "Fixed Tailscale Hostname Storage to Provide Single Source of Truth: Replaced vague documentation ins"
+    }
+  ]
+}
