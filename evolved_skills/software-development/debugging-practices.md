@@ -1,6 +1,6 @@
 ---
 name: debugging-practices
-description: "Field-proven, stepwise debugging for software, content, UI/UX, and workflow failures—code, docs, standards compliance, and accessibility. GEPA-evolved from real Claude Code session traces."
+description: "Load for ANY bug-fix task — code, UI/UX, content, docs, accessibility, or workflow. Reproduce → isolate → fix → prevent cycle with real-session patterns. GEPA-evolved from 353 real Claude Code session bugfixes (+31pp holdout)."
 version: 1.0.0
 evolved_by: GEPA
 evolution_run: ab_test/output/run_20260620_100351
