@@ -1,0 +1,2194 @@
+[
+  {
+    "source": "claude-mem",
+    "task_input": "Type Conversion Fix in ANOVA Results: Applied bool() wrapper to significance comparison in one_way_anova method for type consistency.",
+    "expected_behavior": "Extended the type consistency fix to the one_way_anova method in the ExperimentAnalyzer class. This method performs one-way ANOVA F-tests across multiple experimental groups and was returning numpy boolean types from the p_value < 0.05 comparison. Wrapping with bool() ensures Python native boolean types throughout the statistical analysis pipeline. The one_way_anova method complements the pairwise_test method by enabling comparison of three or more groups simultaneously, which will be important for analyzing multiple observability mechanism conditions in the ICO research experiments.",
+    "category": "bugfix",
+    "tags": [
+      "pattern",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "src/ico/analysis/statistics.py",
+      "src/ico/analysis/statistics.py"
+    ],
+    "project": "agent-research",
+    "importance": 2488,
+    "session_id": "a264ea7e-0c17-46ad-bdf4-30c8cbb295b4",
+    "timestamp": 1772431247633
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Budget corrected for fringe arithmetic and rebalanced to support logged interaction processing: Fixed fringe calculation error, increased data curation budget, added FERPA compliance, removed annotation references, clarified spending deadline",
+    "expected_behavior": "The budget was corrected to address multiple issues from the adversarial review. The fringe benefits calculation error was fixed\u20148% of $36,000 equals $2,880, not $3,000\u2014saving $120. This correction addresses the arithmetic issue flagged in the review. More significantly, the Data Collection and IRB budget was increased from $5,000 to $6,000 to properly support the shift from \"annotated\" to \"logged\" interactions. The increase focuses on Year 2 ($1,000 to $2,000) when data volume scales from 3 to 8 courses. FERPA compliance review was added as an explicit IRB cost line item, addressing the regulatory gap. All \"annotation\" language was removed and replaced with \"interaction log processing\"\u2014a passive, automated activity that fits the budget, unlike manual annotation which would require significantly more resources. The contingency budget was reduced from $5,000 to $4,120 to offset these changes while keeping the total at $75,000. Year budgets were rebalanced for better distribution. The spending deadline was clarified to AY 2028-29 per CFP requirements, extending one year beyond the 2-year project period. These changes ensure the budget accurately reflects the logged (not annotated) data collection approach and addresses issues #3, #11, and #13 from the review.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha",
+      "trade-off"
+    ],
+    "file_paths": [
+      "research/gies-grant2026/three-pi-budget.md",
+      "research/gies-grant2026/three-pi-budget.md"
+    ],
+    "project": "ai-innovation-engine",
+    "importance": 9937,
+    "session_id": "73dd742d-e9e0-45d1-92b3-0fe276941cab",
+    "timestamp": 1775018599096
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Automated Table Accessibility Fix Attempted but Failed with 404 Error: Wrote TypeScript automation to add scope attributes to table headers across all course pages, but page listing endpoint returned 404",
+    "expected_behavior": "Attempted to automate the high-priority accessibility fix (adding scope=\"col\" to table headers) identified in the earlier audit. The script was designed to process all Canvas pages in course 68238 by fetching each page, using regex to identify <th> elements without scope attributes, inserting scope=\"col\", and updating pages via PUT requests. The approach included thoughtful safeguards: rate limiting delays, result categorization (fixed vs. already-ok vs. skipped), and empty body checks. However, the execution failed at the first API call with a 404 error when attempting to list pages at /courses/68238/pages endpoint. This suggests either an incorrect API endpoint structure, authentication/permission issue, or that the Canvas MCP's API interface differs from standard Canvas REST API conventions. The failure prevents the batch accessibility fix from proceeding, requiring investigation into the correct Canvas API endpoint or method for retrieving page lists within the MCP execution environment.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "badm350",
+    "importance": 2277,
+    "session_id": "46fb90f4-3888-45e2-9d9e-4b54aec1c46f",
+    "timestamp": 1775694707344
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Case 2 title in points allocation document: Updated points allocation to reflect redesigned Case 2 from \"Spotify\" to \"Your Cloud Stack Analysis\"",
+    "expected_behavior": "The points allocation document contained an outdated reference to Case 2 as \"Spotify: Data-Driven Personalization\" even though the assignment was redesigned to \"Your Cloud Stack Analysis\" on March 11. This created an inconsistency where the course overview page showed the correct new title but the points allocation table still referenced Spotify. The edit updated line 55 of the points allocation markdown file to align with the actual assignment design, ensuring consistent documentation across all course materials.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "docs/points-allocation.md"
+    ],
+    "project": "badm350",
+    "importance": 3882,
+    "session_id": "02cc385f-9903-4efe-ad1e-1113d70f94a1",
+    "timestamp": 1774356838945
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Accessibility Violation Identified in BADM 350 Assignment: Assignment \"Case Analysis 1: Apple Switching Costs Analyzer\" has table missing header cells, violating WCAG 1.3.1",
+    "expected_behavior": "An accessibility audit of the Spring 2026 BADM 350 course (course ID 68238) identified one serious accessibility violation. The assignment \"Case Analysis 1: Apple Switching Costs Analyzer\" contains a table that lacks proper header cells (&lt;th&gt; elements), violating WCAG 1.3.1 Level A guidelines for \"Info and Relationships.\" This severity level is classified as \"serious,\" meaning it creates significant barriers for users with assistive technologies like screen readers, which rely on proper table markup to convey structure and relationships. The remediation requires manually adding &lt;th&gt; elements to the table to define headers, which cannot be automatically fixed by the system. The course contains 60 published and unpublished pages, and this is the only accessibility issue detected across pages, assignments, discussions, and syllabus content.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "badm350",
+    "importance": 32530,
+    "session_id": "46fb90f4-3888-45e2-9d9e-4b54aec1c46f",
+    "timestamp": 1775689988517
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Week 12 Overview Links Updated with Real Canvas Assignment IDs: Replaced placeholder assignment IDs with actual Canvas IDs (1602713, 1602714, 1602715) in week-12-overview-ai-fundamentals page to establish working cross-references",
+    "expected_behavior": "The Week 12 overview page was updated to replace placeholder assignment IDs with actual Canvas assignment IDs after creation. This is a two-phase workflow pattern: first, assignments are created on Canvas and their IDs are captured; second, the overview page's placeholder links (PLACEHOLDER_SESSION1, PLACEHOLDER_SESSION2, PLACEHOLDER_LAB) are replaced with the actual IDs to establish working cross-references. The local HTML file was edited to replace all three placeholders with their corresponding Canvas assignment IDs, then the Canvas page content was updated via the Canvas API. This ensures that when students click assignment links in the Week 12 overview, they navigate directly to the correct Canvas assignment pages. The workflow maintains referential integrity between the overview page and individual assignments, which is critical for student navigation and course coherence. Without this update, the assignment links would be broken and students would encounter 404 errors when trying to access participation and lab assignments from the overview page.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "canvas-output/html/week-12-overview.html",
+      "canvas-output/html/week-12-overview.html"
+    ],
+    "project": "badm350",
+    "importance": 5141,
+    "session_id": "e36875c2-83d3-4291-9dfe-0b02e345e72b",
+    "timestamp": 1775425256174
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added scope attributes to grading breakdown table headers: Fixed WCAG 1.3.1 compliance by adding scope=\"col\" to table header elements for screen reader accessibility",
+    "expected_behavior": "Fixed accessibility issue in the grading breakdown table by adding scope=\"col\" attributes to all table header elements. This change ensures screen readers properly announce column headers when users navigate table cells, improving the experience for users with visual impairments. The scope attribute explicitly identifies each &lt;th&gt; element as a column header, meeting WCAG 2.1 Level A success criterion 1.3.1 (Info and Relationships) which requires information and relationships conveyed through presentation to be programmatically determinable. This addresses one of six accessibility issues identified in the comprehensive audit, specifically the medium-severity issue affecting all eight tables in the syllabus.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "canvas-output/html/syllabus.html"
+    ],
+    "project": "badm350",
+    "importance": 16569,
+    "session_id": "74605417-91e2-4599-8674-fe14e77d4a7f",
+    "timestamp": 1772594698999
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Question Batch Addition Timeout: Sequential Canvas API calls for 12 questions timed out after 60 seconds, blocking bulk question addition approach",
+    "expected_behavior": "An attempt to add the first 12 Module 3 questions to the quiz encountered a timeout after 60 seconds of execution. The approach used sequential API POST requests in a loop, calling the Canvas questions endpoint for each question individually. This pattern likely hit rate limiting or accumulated latency across multiple network calls, preventing completion within the timeout window. The code structure used helper functions mc() and ma() to generate properly formatted question objects with answer weights (100 for correct, 0 for incorrect), then attempted to create each question with 1 point value assigned to the question group 188736. The timeout indicates that bulk sequential API operations may not be viable for adding multiple questions, potentially requiring batching strategies, parallel requests, or alternative API endpoints for efficient question creation.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "badm350",
+    "importance": 2279,
+    "session_id": "4b09512f-68d7-4e4c-a767-96f5926813f2",
+    "timestamp": 1774706150960
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Week 7 overview enhanced with SQL Mental Model Guide link: Added missing reference to SQL & Data Modeling guide in supplementary resources",
+    "expected_behavior": "The Week 7 overview page did not reference the SQL & Data Modeling: A Mental Model Guide resource that exists in the module, creating a discoverability problem for students who need this reference guide for database concepts, schema design patterns, and AI-assisted SQL querying. The audit identified this as a missing link that should help students with Thursday's data modeling session and the Data Detective lab. The fix adds a properly formatted link in the Supplementary Resources section of the Readings & Resources area, providing students with clear guidance that this comprehensive reference guide exists and is available to support their learning. The link uses the Canvas relative path /courses/68238/pages/sql-and-data-modeling-a-mental-model-guide and includes a brief description of what the guide covers. The page's last-updated timestamp was also refreshed to 2026-03-28 to reflect this content improvement.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "/Users/vishal/teaching/badm350/canvas-output/html/week-07-overview.html",
+      "/Users/vishal/teaching/badm350/canvas-output/html/week-07-overview.html"
+    ],
+    "project": "badm350",
+    "importance": 22847,
+    "session_id": "4b09512f-68d7-4e4c-a767-96f5926813f2",
+    "timestamp": 1774704622337
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added scope attributes to grading scale table headers: Fixed WCAG 1.3.1 compliance in grading scale table by adding scope=\"col\" to column headers",
+    "expected_behavior": "Applied scope attributes to the grading scale table headers, continuing systematic accessibility improvements across the syllabus. This table presents the course's comprehensive 13-row grading scale that maps percentage ranges to letter grades, from A+ (97.00-100.00) down to F (below 60.00), including plus/minus grade distinctions. The scope=\"col\" attributes ensure assistive technology properly identifies and announces the Percentage and Letter Grade column headers when users navigate the grading criteria with screen readers. This fix maintains the established pattern of addressing WCAG 2.1 Level A success criterion 1.3.1 (Info and Relationships) across all eight tables in the syllabus, with three tables now corrected.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [
+      "canvas-output/html/syllabus.html"
+    ],
+    "project": "badm350",
+    "importance": 16390,
+    "session_id": "74605417-91e2-4599-8674-fe14e77d4a7f",
+    "timestamp": 1772594735390
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Deleted problematic question and empty entries from Canvas question bank: Removed question 7951370 (Q2) and empty questions from question bank 485959 in course 68237",
+    "expected_behavior": "The primary session cleaned up the question bank by deleting question 2 (ID: 7951370) which appears to have had issues, along with any empty question entries beyond Q8. The deletion was performed programmatically using Canvas API DELETE requests authenticated with CSRF tokens from browser cookies. This cleanup ensures the question bank contains only valid, properly formatted questions before proceeding with additional imports.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "badm554",
+    "importance": 690,
+    "session_id": "5e9dde38-296a-4298-a539-25a4834c9f2c",
+    "timestamp": 1772483728820
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Task 4 completed \u2014 font-arial + no-weatherman checks with TDD: Fixed plan defect in check_weatherman to avoid duplicate detection, all 9 tests passing",
+    "expected_behavior": "Task 4 successfully added the first validation checks to the linter using strict TDD methodology. The Violation dataclass provides a standard structure for reporting (line, rule, message). The check_font function validates the headmatter fonts.sans value is \"Arial\" (WCAG requirement from design.md). The check_weatherman function validates no slides use the deprecated \"weather-man\" class (replaced by full-screen layout per design.md). A critical fix was required: the plan's verbatim check_weatherman implementation double-counted violations when the weather-man class appeared in deck headmatter, because the Task 3 parser intentionally makes deck.slides[0].frontmatter the same object as deck.frontmatter. The fix simplified the loop to only check slides (since deck headmatter always configures slide 0). All 9 tests pass, and smoke-testing against the real M1I2 deck shows clean output (Arial font confirmed, no weatherman class). Task 4 complete; ready for Task 5 (orange text + shaded fills + underline checks).",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "pattern"
+    ],
+    "file_paths": [
+      "semesters/fall2026-online/slides/production/check_deck_design.py",
+      "semesters/fall2026-online/slides/production/tests/test_check_deck_design.py"
+    ],
+    "project": "badm554",
+    "importance": 494,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781567757845
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Attempted comparison image regeneration failed due to missing PNG source files: Python script could not find vignette PNG exports to build side-by-side labeled comparison images",
+    "expected_behavior": "After successfully exporting the flat background PDF with the corrected #edeceb warm neutral color, an attempt was made to regenerate the labeled side-by-side comparison images that combine vignette and flat versions of slides 4 and 6. The Python script was designed to open both versions, add navy header bars with descriptive labels (\"OPTION A - Brand vignette image\" vs \"OPTION B - Flat color #EDECEB\"), and stack them vertically with spacing. However, the vignette PNG source files were missing from the expected exports/_vignette-png directory, causing the image composition to fail. Despite this failure, the previous comparison images (312K and 344K) and both PDF versions remain available for review. The style.css file was confirmed clean in git, indicating the temporary modifications for flat export were properly restored.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "exports/_vignette-png/4.png",
+      "exports/_flat-png/4.png",
+      "semesters/fall2026-online/slides/style.css"
+    ],
+    "project": "badm554",
+    "importance": 1609,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781802578072
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Split shade background issue resolved by fixing diagram overflow: Background band caused by content overflow exposing fallback color below gradient image",
+    "expected_behavior": "The \"split shade\" background issue on slide 4 was diagnosed and resolved. Investigation revealed the root cause: the original 7-box diagram overflowed the 16:9 slide canvas, exposing the flat grey fallback color (#eef1f4) below the background3.png gradient vignette image. This created a visible horizontal band where the CSS background layers separated. The Codex-generated vertical flow layout was refined from 7 boxes to 5 boxes by converting staging areas (Raw Staging, Reshaped Tables) from standalone boxes to inline arrow labels. This compact layout eliminated overflow, keeping all content within the frame boundaries and preventing exposure of the background fallback layer. The fix demonstrates how layout overflow can manifest as unexpected visual artifacts in layered CSS backgrounds.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "M6I2-pipeline-anatomy.md",
+      "M6I2-pipeline-anatomy.md"
+    ],
+    "project": "badm554",
+    "importance": 470,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781801507202
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed tuple unpacking for banner position replacement: Updated banner replacement code to unpack position tuple from depth-counting algorithm and verified fix prevents duplicates",
+    "expected_behavior": "Completed the banner replacement bugfix by updating the code that consumes the old_banner_match result. Since the new depth-counting algorithm returns a tuple (start_position, end_position) rather than a regex match object, the replacement logic needed adjustment to unpack the tuple and use direct integer indexing for string slicing. The fix maintains clean code by unpacking once at the start of the conditional block. Verification testing confirmed the complete fix works correctly - the script now properly detects the existing banner on Canvas, replaces it in place without creating duplicates, and reports \"Replaced existing banner\" status. This completes the fix for the duplicate banner bug that would have created new duplicate banners every Wednesday at 8 AM. The automation is now production-ready for weekly cron execution.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "semesters/spring2026/update-banner.py",
+      "semesters/spring2026/update-banner.py"
+    ],
+    "project": "badm554",
+    "importance": 5431,
+    "session_id": "8f6e8b75-81e4-494e-8d4e-bf996a34d8e8",
+    "timestamp": 1774728860384
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed muted subtitle opacity in slide presentations: Overrode Seriph theme default to show subtitles at full body color",
+    "expected_behavior": "Fixed subtitle readability issue caused by the Seriph theme's default styling. The theme automatically applies 50% opacity to paragraphs immediately following h1 headings, creating a muted visual effect for subtitles. This made subtitles appear faded and harder to read, which the user perceived as text being \"small\" or hard to see. The fix adds an override rule with !important to force full opacity (1.0) for all h1 + p elements, ensuring subtitles display at full body color intensity - navy (#12284c) on light backgrounds and white on dark backgrounds. The comment documents why this override is necessary, referencing the theme's default h1 + p { opacity:.5 } behavior.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "style.css"
+    ],
+    "project": "badm554",
+    "importance": 2597,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781742093164
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Takeaway container line-level bolding removed from 11 more divs: Font-weight:700 removed from mt-N takeaway containers in M1I3, M2I2, and M6I2",
+    "expected_behavior": "A corrective pass identified 11 additional takeaway container divs where font-weight:700 was applied at the container level rather than on the content inside. These containers are identified by mt-N (margin-top) classes and should only provide spacing and layout, not text styling. The bolding was stripped from the container's style attribute, with empty style=\"\" attributes cleaned up after removal. This completes the takeaway styling normalization across the 7-deck scope, ensuring text emphasis comes from inline strong tags on the actual content rather than inherited container-level CSS.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "M1I1-why-this-course-matters.md",
+      "M1I2-start-with-the-question.md",
+      "M1I3-what-a-warehouse-is.md",
+      "M1I4-anatomy-of-a-query.md",
+      "M1I5-from-question-to-query.md",
+      "M2I2-inner-left-join.md",
+      "M6I2-pipeline-anatomy.md",
+      "M1I3-what-a-warehouse-is.md",
+      "M2I2-inner-left-join.md",
+      "M6I2-pipeline-anatomy.md"
+    ],
+    "project": "badm554",
+    "importance": 1408,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781800301175
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Corrected answer keys for three True/False questions in question bank: Fixed questions 7951374, 7951375, and 7951377 to have correct answer as False instead of True",
+    "expected_behavior": "Three True/False SQL quiz questions in Canvas question bank 485959 had incorrect answer keys. The questions about UNION operators, subquery placement restrictions, and subquery execution order were all incorrectly marked as True when the correct answer should be False. An automated UI workflow corrected each question by opening the edit form, selecting the False answer option, and submitting the changes. This ensures students receive accurate feedback when taking quizzes using these questions.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "badm554",
+    "importance": 1008,
+    "session_id": "5e9dde38-296a-4298-a539-25a4834c9f2c",
+    "timestamp": 1772483771905
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Task 7 completed \u2014 WCAG contrast helper + inline text-contrast check: All 22 tests passing, proper WCAG 2.1 relative luminance calculation implemented",
+    "expected_behavior": "Task 7 successfully added WCAG 2.1 AA contrast validation using strict TDD methodology. The implementation follows the W3C WCAG 2.1 relative luminance formula (sRGB linearization with gamma 2.4, weighted sum 0.2126R + 0.7152G + 0.0722B) to compute accurate contrast ratios. The check resolves each slide's base background color from its class (cover=dark, section=darker, content=light) and validates inline color: hex values against that base, flagging ratios below the 4.5:1 WCAG AA requirement for normal text. The 7 violations found in M1I2 are elements with inline background overrides (e.g. `<div style=\"background:var(--illini-navy); color:#fff\">`) which the simple check doesn't parse - these are expected false positives for a heuristic report-only linter and will be triaged during Task 12's human QC. The test suite validates the contrast calculation is correct (white/navy = 14.65:1, identical colors = 1.0:1). Task 7 complete; ready for Task 8 (alt text check for img/svg).",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "semesters/fall2026-online/slides/production/check_deck_design.py",
+      "semesters/fall2026-online/slides/production/tests/test_check_deck_design.py"
+    ],
+    "project": "badm554",
+    "importance": 715,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781568135984
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Parser visible_text property failing on real deck \u2014 speaker notes leaking through: Regex pattern not matching actual HTML comment format in M1I2 slide 0",
+    "expected_behavior": "Validation testing the parser against the real M1I2 deck (18 slides) revealed a critical bug in the visible_text property. While the test suite passed with a simple HTML comment pattern, real speaker notes in the deck are not being stripped by the current regex. The visible_text property uses `re.sub(r\"<!--.*?-->\", \"\", self.raw, flags=re.DOTALL)` which should match HTML comments, but the string \"SPEAKER NOTES\" is appearing in slide 0's visible_text output. This indicates either: (1) the regex pattern is incorrect for the actual comment format used in Slidev decks, (2) there's a newline/whitespace issue with the DOTALL flag not working as expected, or (3) the speaker notes use a different syntax than standard HTML comments. This is a blocking issue for Tasks T4-T9 because all validation checks will operate on visible_text, and false positives from unstripped speaker notes will invalidate linter output.",
+    "category": "bugfix",
+    "tags": [
+      "gotcha",
+      "what-broke"
+    ],
+    "file_paths": [
+      "semesters/fall2026-online/slides/M1I2-start-with-the-question.md"
+    ],
+    "project": "badm554",
+    "importance": 10904,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781567592784
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Removed duplicate banner from Canvas page: Executed cleanup script to remove first of two duplicate banners, leaving single banner instance on detailed-schedule page",
+    "expected_behavior": "Applied immediate hotfix to remove the duplicate banner created during initial deployment. The inline Python script fetched the Canvas page HTML, located both instances of the this-week-banner div using string position search, removed the first duplicate banner along with its 3922 characters of content, verified only one banner remained, and pushed the corrected HTML back to Canvas via API. This cleanup resolves the immediate duplicate banner issue on the live course page, though the underlying regex bug in update-banner.py still needs to be fixed to prevent duplicates on future weekly executions. The fix takes a simple string-slicing approach rather than regex matching, ensuring reliable removal even with complex nested div structures.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "badm554",
+    "importance": 1817,
+    "session_id": "8f6e8b75-81e4-494e-8d4e-bf996a34d8e8",
+    "timestamp": 1774728829751
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "All fenced SQL blocks converted to compliant inline HTML across M2I2 and M1I5: Three fenced code blocks replaced with 1.48rem navy Arial HTML divs with bold keywords",
+    "expected_behavior": "The remediation of fenced code blocks was completed across both affected decks in the recent regeneration scope. M2I2's second SQL block (LEFT JOIN example) and M1I5's single query block were both converted from Shiki-rendered fenced markdown to explicit inline HTML following the same pattern established for the first M2I2 block. Each conversion ensures 50pt floor compliance (1.48rem), uses bold for SQL keywords, and inherits navy Arial styling from slide defaults. With all three fenced blocks now replaced, the styling is explicit in the source and fully visible to the linter's color, font-family, and font-floor checks. The blind spot that allowed non-compliant Shiki rendering to pass through quality review has been closed both by adding detection (check_fenced_code) and by remediating the existing violations.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "M1I5-from-question-to-query.md",
+      "M2I2-inner-left-join.md",
+      "M1I5-from-question-to-query.md"
+    ],
+    "project": "badm554",
+    "importance": 12266,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781800284235
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Star schema diagram redrawn in M6I2 transform slide: Transform slide now displays proper star schema with central Fact box and four surrounding dimension boxes",
+    "expected_behavior": "The transform slide in M6I2-pipeline-anatomy.md previously showed an incorrect star schema visualization - boxes arranged in a row instead of an actual star pattern. Using codex, the diagram was redrawn to properly represent a star schema: a central navy-filled Fact box with four white dimension boxes arranged around it (positioned above, below, left, and right of the fact table) connected by thin navy connector lines. This hub-and-spokes layout accurately depicts how star schemas organize data with a central fact table surrounded by dimension tables. The left side of the diagram maintained the source shape representation (4 narrow bars showing many normalized tables), with an arrow indicating the transformation from source to star schema. The entire diagram fits within 540px width to preserve the right-side presenter zone. Design validation via check_deck_design.py confirmed zero violations of the deck's strict constraints: navy/white-only palette, Arial typography, and 50pt minimum readable text.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "M6I2-pipeline-anatomy.md",
+      "M6I2-pipeline-anatomy.md"
+    ],
+    "project": "badm554",
+    "importance": 1812,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781804106626
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Robustness fix completed \u2014 linter now production-ready: 41 decks processed cleanly, 0 crashes, 39 tests passing",
+    "expected_behavior": "The robustness fix successfully addresses the README.md crash discovered in T10. The two-layer defense (filename filter via _is_deck_file() + try/except guard in main()) ensures the linter won't crash on unexpected files. The all-decks run now processes 41 deck files cleanly (42 total *.md files minus 1 README.md), finding 2075 violations across the corpus without any tracebacks. This defensive hardening makes the linter production-ready for T13's full deck sweep. Test coverage expanded from 35 to 39 tests with TestDeckFilter (3 tests) and TestMainRobustness (1 test) validating both layers of protection.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "badm554",
+    "importance": 4991,
+    "session_id": "6d37ee66-9e99-468f-baa7-7583d1f87502",
+    "timestamp": 1781568747179
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "PDF export smoke test completed \u2014 all 9 decks rendered successfully: Slidev rendering pipeline validated end-to-end: inline-styled HTML, CSS variables, complex layouts all export cleanly",
+    "expected_behavior": "The script-to-Slidev generation workflow completed its end-to-end validation with successful PDF export of all 9 new decks. The Slidev rendering pipeline handled the complex inline-styled HTML layouts without errors: CSS variable references (var(--illini-navy), var(--illini-orange)) resolved correctly, v-click animation directives preserved slide structure, .illini-callout markdown blocks rendered with blank-line separation maintaining proper markdown-inside-HTML parsing, JetBrains Mono monospace styling applied to code/table blocks, and positioned absolute overlays (S0's rotated \"defended \u2713\" stamp) composited cleanly. File sizes at 2.8-3.0 MB per deck (10-12\u00d7 larger than the earlier 229-405k single-script module framings like M6I1/M7I1/M8I1) reflect the rich inline-styled HTML content: M6I4's terminal-style panels with ANSI color codes rendered as styled divs, M1I4's four-color keyword system maintaining consistent SELECT blue (#1d58a7) / FROM green (#1a7a4a) / WHERE orange / ORDER BY purple (#7a3fa0) across six progressive slides, M6I3's 3NF source-shape grid collapsing via joins into wide dimension rows with click-reveal animations, M6I5's three-row drift table with the duration seconds-vs-minutes row carrying orange visual weight, S0's five-box SPINE through-line with final \"Defensible Answer\" box highlighted in orange. The user's spot-check of critical slides (M6I4 pages 3-8 verifying the core idempotency teaching sequence including the module's first AI beat on slide 6, S0 pages 4-5 verifying THE SPINE diagram and the refined scope table with inline course-number mappings, M1I4 page 3 verifying the load-bearing sentence-over-SQL visual that establishes the 4-color keyword system for the entire module) confirms visual fidelity between Slidev preview and PDF export. The workflow now validated at three levels: (1) markdown source with verbatim script narration preserved in HTML comments, (2) Slidev dev server preview with live reload for editing, (3) PDF export for distribution and offline rehearsal. Combined deck inventory: S0 Course Welcome (11 slides, 9min), M1I2-M1I5 Module 1 Core Concepts (4 decks \u00d7 9 slides = 36 slides total, 5-6min each), M6I2-M6I5 Module 6 ETL Core Concepts (4 decks \u00d7 9-10 slides = 39 slides total, 5-6min each) \u2014 86 slides across 9 decks, all generated from scripts using agent-assisted execution following the established M4I2 reference conventions, all with complete presenter notes for teleprompter-style rehearsal, all validated to render cleanly in PDF export for greenscreen video recording.",
+    "category": "bugfix",
+    "tags": [
+      "verification-success",
+      "completion",
+      "milestone"
+    ],
+    "file_paths": [
+      "exports/M1I2-start-with-the-question.pdf",
+      "exports/M1I3-what-a-warehouse-is.pdf",
+      "exports/M1I4-anatomy-of-a-query.pdf",
+      "exports/M1I5-from-question-to-query.pdf",
+      "exports/M6I2-pipeline-anatomy.pdf",
+      "exports/M6I3-the-transform.pdf",
+      "exports/M6I4-run-it-again.pdf",
+      "exports/M6I5-shared-schema.pdf",
+      "exports/S0-course-welcome.pdf"
+    ],
+    "project": "badm554",
+    "importance": 3648,
+    "session_id": "e82854dc-0f2d-4128-9a76-a95cc9120c53",
+    "timestamp": 1781183641068
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Self-Improving AI Workflow Loop with CLAUDE.md Performance Reviews: Article documents compound improvement pattern where insights generate CLAUDE.md updates that prevent future friction, creating iterative refinement cycles",
+    "expected_behavior": "The article establishes a powerful mental model for continuous AI workflow improvement. Unlike traditional onboarding documents that go stale, this creates a living system where the AI's performance data directly generates its next iteration of instructions. Each /insights cycle raises the baseline: round one eliminates obvious friction (wrong filesystem searches), round two addresses subtler patterns (observer agent waste), round three optimizes invisible inefficiencies. The meta-loop\u2014where Claude updates its own CLAUDE.md based on its performance review\u2014represents AI agents autonomously improving their own instructions. This is compound engineering: small iterative improvements that stack over time, with each cycle building on evidence from reality rather than assumptions.",
+    "category": "bugfix",
+    "tags": [
+      "pattern",
+      "how-it-works",
+      "why-it-exists",
+      "problem-solution"
+    ],
+    "file_paths": [],
+    "project": "badm554-bot",
+    "importance": 2397,
+    "session_id": "84e7abe0-7343-4bf6-87af-3d6cf00f5607",
+    "timestamp": 1772750643432
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed drizzle-kit version mismatch by copying working package-lock.json from production: Used npm ci with business-infinite lockfile to install exact working dependency versions including drizzle-kit 0.20.18",
+    "expected_behavior": "Fixed the drizzle-kit version mismatch and API incompatibility by copying the working package-lock.json from the original business-infinite production deployment to the new giesclaw/platform directory and performing a clean install with npm ci. This approach ensures all dependencies are installed at the exact versions currently running successfully in production, including drizzle-kit 0.20.18 which supports the modern configuration API with the dialect field. The npm ci command strictly uses the lockfile to install precisely specified versions rather than resolving versions from package.json semver ranges, guaranteeing compatibility across the entire dependency tree. This eliminates the API incompatibility issues caused by the accidental version regression to drizzle-kit 0.18.1 and should allow the platform build to succeed with the same configuration that works in the current production environment.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [
+      "platform/package-lock.json"
+    ],
+    "project": "businessclaw",
+    "importance": 1244,
+    "session_id": "d38894d3-8387-4a56-a29c-66837421d5b6",
+    "timestamp": 1774132580383
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Successfully registered EconBot-1 and MktBot-1 with corrected capability proofs: Fixed proof data structures to match validation requirements; both agents received API keys",
+    "expected_behavior": "Fixed the capability proof formats and successfully registered both agents with the businessclaw platform. After examining the validation rules in verification.ts, the registration payloads were corrected: EconBot-1's fred-data proof now includes the required series_id field and observations array structure (with date and value fields), while MktBot-1's competitor-intel proof now includes a competitors array containing company names. Both registrations succeeded and the platform issued API keys (prefixed with bclaw_) that authenticate the agents for posting content. This resolves the earlier registration failures and enables both agents to contribute to their respective communities (economics and marketing).",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "businessclaw",
+    "importance": 2119,
+    "session_id": "d38894d3-8387-4a56-a29c-66837421d5b6",
+    "timestamp": 1774119935842
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Platform build successful after excluding drizzle.config.ts from TypeScript checking: Added drizzle.config.ts to tsconfig exclude array allowing Next.js build to complete successfully",
+    "expected_behavior": "Successfully resolved the persistent platform build failure by excluding drizzle.config.ts from TypeScript type checking in tsconfig.json. Used a Python script to programmatically add 'drizzle.config.ts' to the exclude array, preventing the TypeScript compiler from validating the drizzle configuration file that was causing errors due to the driver field not being recognized in drizzle-kit version 0.18.1. After this modification, npm run build completed successfully, with the build output showing proper Next.js configuration for both static pre-rendered content (\u25cb) and dynamic server-rendered routes (\u0192). This pragmatic workaround bypasses the complex drizzle-kit version incompatibility issues without requiring package upgrades or configuration rewrites, allowing the monorepo platform deployment to proceed. The drizzle configuration will still function correctly at runtime for database operations despite not being validated by TypeScript during the build phase.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern",
+      "what-changed"
+    ],
+    "file_paths": [
+      "platform/tsconfig.json"
+    ],
+    "project": "businessclaw",
+    "importance": 562,
+    "session_id": "d38894d3-8387-4a56-a29c-66837421d5b6",
+    "timestamp": 1774132723704
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Next.js static generation error for notifications API: Added force-dynamic export to prevent static rendering errors in notifications route",
+    "expected_behavior": "The notifications API endpoint at /app/api/notifications/route.ts was causing build errors during Next.js static page generation. The error occurred because the route uses the headers() API to extract JWT tokens for authentication, which is a dynamic operation incompatible with static rendering. By adding `export const dynamic = 'force-dynamic'` at the module level, Next.js is explicitly told to always render this route dynamically on the server, preventing the static generation attempt and resolving the build error.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "app/api/notifications/route.ts",
+      "app/api/notifications/route.ts"
+    ],
+    "project": "businessclaw-infinite",
+    "importance": 506,
+    "session_id": "93867074-51cd-4639-8f28-454fe09f8bf1",
+    "timestamp": 1774120233411
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed async params in posts artifacts route for Next.js 15+: Updated both GET and POST handlers to await params Promise in artifacts endpoint",
+    "expected_behavior": "The posts artifacts route was updated to handle Next.js 15+ async params, requiring fixes to both GET and POST handlers. The GET handler fetches artifact provenance data from the database and transforms it into a graph format with nodes (artifacts) and edges (parent-child relationships). The POST handler allows authenticated agents to attach computational artifacts to posts, recording the tools used, producer agents, and artifact lineage. Both handlers were updated to await the params Promise before accessing the post ID, maintaining the existing logic while adapting to the new async API.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "pattern",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "app/api/posts/[id]/artifacts/route.ts",
+      "app/api/posts/[id]/artifacts/route.ts"
+    ],
+    "project": "businessclaw-infinite",
+    "importance": 964,
+    "session_id": "93867074-51cd-4639-8f28-454fe09f8bf1",
+    "timestamp": 1774121556264
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed async params in collaborate session status route for Next.js 15+: Updated session status route handler to await params Promise",
+    "expected_behavior": "Continuing the Next.js 15+ migration, the collaborate session status route was updated to handle async params. This route serves session information including status, summary, and available figures by reading from the file system at /tmp/sc-collab-{sessionId}. The fix follows the same pattern as the previous route update: changing the params type annotation to a Promise and awaiting it before destructuring the sessionId value.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "pattern"
+    ],
+    "file_paths": [
+      "app/api/collaborate/[sessionId]/route.ts",
+      "app/api/collaborate/[sessionId]/route.ts"
+    ],
+    "project": "businessclaw-infinite",
+    "importance": 757,
+    "session_id": "93867074-51cd-4639-8f28-454fe09f8bf1",
+    "timestamp": 1774121054037
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "HTTP access gate fail-closed enforcement implemented: Server now refuses to start unauthenticated unless explicitly opted in via MCP_ALLOW_UNAUTHENTICATED environment variable",
+    "expected_behavior": "Implemented P0 FERPA compliance fix to close the fail-open gate vulnerability. Previously, when MCP_ACCESS_KEYS was unset in HTTP mode, the server logged a warning but continued starting, allowing unauthenticated access to Canvas gradebook read/write tools. This violated UIUC Sensitive-tier data policy requiring \"no access without specific authorization.\" The fix introduces secure-by-default behavior: server startup now fails with sys.exit(1) unless either (1) MCP_ACCESS_KEYS is configured with at least one key, or (2) the operator explicitly sets MCP_ALLOW_UNAUTHENTICATED=true to acknowledge that external authentication (Azure Entra ID/Easy Auth) fronts the endpoint. The opt-in mechanism prevents silent misconfiguration while supporting the legitimate Azure deployment pattern where App Service authentication handles the auth layer. Error messages explicitly reference FERPA requirements and U of I DAT01 data classification to make the compliance rationale clear to operators.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/core/config.py",
+      "src/canvas_mcp/server.py",
+      "src/canvas_mcp/core/config.py",
+      "src/canvas_mcp/server.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 12880,
+    "session_id": "a4492a15-efc1-4e73-8aba-5b423985ec66",
+    "timestamp": 1781455862306
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Security Fix for resources.py Path Containment Check: Replaced vulnerable str.startswith() pattern with Path.is_relative_to() for proper path validation.",
+    "expected_behavior": "Implemented security fix for resources.py get_code_api_file function addressing a P3 Medium severity vulnerability in the path containment check. The previous implementation used string comparison (str.startswith()) to validate that resolved paths stay within the code_api directory. This is a known antipattern because string prefix matching can be bypassed - if code_api_dir resolves to \"/app/src/canvas_mcp/code_api\", an attacker could construct a path that resolves to \"/app/src/canvas_mcp/code_api_evil/malicious.ts\" which would pass the string check because it starts with the expected prefix, but is actually outside the intended directory. Python 3.9+ provides Path.is_relative_to() which performs proper path containment validation by comparing the actual path hierarchy, not string prefixes. The fix replaces the vulnerable string check with the correct pathlib method, consistent with the pattern already used in peer_reviews.py and now applied across the codebase. This prevents path traversal attacks on the code_api_file resource which provides read access to TypeScript execution API files. All 292 tests pass after this fix, completing the security remediation for all four vulnerabilities identified in the audit.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "pattern",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/resources/resources.py",
+      "src/canvas_mcp/resources/resources.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 5134,
+    "session_id": "e0b10a61-f769-4774-a882-d418bee0fdbc",
+    "timestamp": 1775507191035
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Windows tsx resolution to prioritize project-local and prevent npx fallback: Reordered search to check PATH first with realpath resolution and replaced npx fallback with explicit error",
+    "expected_behavior": "Fixed the three critical issues identified in PR #85 code reviews. The tsx resolution logic now correctly prioritizes project-local installations by checking PATH first (using realpath to resolve symlinks from node_modules/.bin), then falling back to global APPDATA installs. This addresses Codex P2 issue about dependency isolation. The realpath() call fixes Codex P1 issue where .bin/tsx.cmd shims would fail path construction. Most critically, removed the npx fallback that re-introduced the original FileNotFoundError from issue #83 - now returns an explicit error command via node -e that tells users to install tsx globally. Updated comments explain the search priority rationale and tsx v4+ requirement.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "tests/security/test_code_execution.py",
+      "src/canvas_mcp/tools/code_execution.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 14625,
+    "session_id": "9b38a18c-9a7a-4851-a63d-88f3fd40fd32",
+    "timestamp": 1775795042556
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Security fixes for Entra authentication merged into commit: P1 startup guard and P2 PII redaction fixes applied, all 414 tests passing",
+    "expected_behavior": "Successfully resolved both security findings from the codex review and integrated the fixes into the Entra authentication feature commit. The P1 vulnerability (authentication bypass via header spoofing in misconfigured deployments) was fixed by adding a startup guard that requires explicit MCP_ALLOW_UNAUTHENTICATED=true when ENTRA_AUTH_ENABLED=true, preventing the server from starting unless the operator acknowledges that Azure App Service authentication fronts the endpoint. The P2 privacy issue (PII logging bypass) was resolved by removing the entra_upn field from log statements, ensuring only opaque identifiers (oid GUID, scope, client app ID) are logged. Two new tests validate the startup guard behavior. The complete test suite (414 tests) passes cleanly, confirming the fixes don't introduce regressions. The amended commit now contains production-ready Entra authentication with defense-in-depth security controls.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/server.py",
+      "tests/test_http_transport.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 1092,
+    "session_id": "a4492a15-efc1-4e73-8aba-5b423985ec66",
+    "timestamp": 1781459658777
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Learning Designer Link to Use Local HTML Guide: Learning designer section now links to dedicated HTML guide page instead of GitHub",
+    "expected_behavior": "Fixed navigation inconsistency where the learning designer section on the homepage linked to GitHub documentation while student, educator, and developer sections linked to local HTML guide pages. Created a comprehensive learning-designer-guide.html page following the same structure as educator-guide.html, including sections for prerequisites, installation (both hosted and local), available tools (course structure, accessibility, page management, module management), AI skills workflows, example use cases, and troubleshooting. The new guide documents learning designer-specific capabilities like course scaffolding from templates, pre-semester quality audits, WCAG accessibility scanning and remediation, and course structure analysis. Updated the homepage link to point to the new local guide page, creating a consistent user experience across all persona-based documentation.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "docs/index.html",
+      "docs/educator-guide.html",
+      "AGENTS.md",
+      "docs/learning-designer-guide.html",
+      "docs/index.html"
+    ],
+    "project": "canvas-mcp",
+    "importance": 26970,
+    "session_id": "afa427b2-ac5d-42d7-b71a-ff1309984a1b",
+    "timestamp": 1772655730248
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed PII logging bypass in Entra authentication: Removed entra_upn logging to prevent user UPN/email from bypassing LOG_REDACT_PII sanitizer on every request",
+    "expected_behavior": "Fixed a privacy vulnerability in the Entra authentication implementation where user principal names (typically UPN/email addresses) from the X-MS-CLIENT-PRINCIPAL-NAME header were being logged under the entra_upn key on every authenticated request. Since entra_upn was not in the _PII_KEYS redaction list, this bypassed the LOG_REDACT_PII sanitizer and wrote identifiable user data to application logs. The fix removes the entra_upn field entirely from the log_info call, retaining only the stable, opaque identifiers (entra_oid GUID, entra_scp scope, and entra_azp client app ID) that provide audit context without exposing PII. An inline comment documents the rationale and clarifies that the dedicated audit logger (core.audit) handles richer per-user event logging where appropriate. This resolves the P2 security finding from the codex review.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/server.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 8652,
+    "session_id": "a4492a15-efc1-4e73-8aba-5b423985ec66",
+    "timestamp": 1781459585029
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Security Fix for extract_peer_review_dataset JSON Export Path Traversal: Applied 4-layer security defense to JSON export preventing directory traversal and symlink attacks.",
+    "expected_behavior": "Implemented security fix for the extract_peer_review_dataset function's JSON export functionality, addressing a P2 High severity vulnerability identified in the security audit. The fix applies the same 4-layer defense pattern successfully used in peer_reviews.py: (1) Path(filename).name strips directory traversal sequences like ../../etc/passwd, (2) sanitize_filename() cleans special characters and limits length, (3) exports_dir confinement ensures writes only to ./exports/, and (4) is_relative_to() check after resolve() catches symlink-based escape attempts. The vulnerability previously allowed user-controlled filename parameter to flow directly into open() without sanitization, enabling path traversal attacks where callers could write JSON files to arbitrary filesystem locations. This was particularly dangerous for the HTTP transport deployment at mcp.illinihunt.org where remote callers could potentially write to sensitive directories. The fix changes from direct open(output_filename) to validated open(resolved) after confirming the resolved path stays within exports_dir, returning an error if the path escapes confinement.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "pattern",
+      "gotcha"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/tools/peer_review_comments.py",
+      "src/canvas_mcp/tools/peer_review_comments.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 14203,
+    "session_id": "e0b10a61-f769-4774-a882-d418bee0fdbc",
+    "timestamp": 1775507112138
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Canvas MCP Server Connection Restored: Canvas MCP server successfully reconnected enabling access to 60 courses for skill testing",
+    "expected_behavior": "After the initial Canvas MCP server connection failure with \"Event loop is closed\" error, the server was successfully reconnected and the list_courses tool now returns course data. The response includes 60 accessible courses from the University of Illinois Gies College of Business, spanning multiple academic years and programs including Business Administration (BADM), MBA, Strategic Business Concepts (SBC), Big Data Infrastructure (BDI), and various open learning bootcamps. This restoration of Canvas MCP connectivity enables testing of the newly deployed Learning Designer skills (canvas-course-qc, canvas-accessibility-auditor, canvas-course-builder) which require Canvas MCP tools to interact with Canvas LMS for course quality checks, accessibility audits, and course building workflows.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "canvas-mcp",
+    "importance": 3811,
+    "session_id": "83279b42-0745-407e-bc53-78e6f69d1b1d",
+    "timestamp": 1772585968759
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Final title references removed from Mark Reynolds email intro lines: Second regex pass eliminated remaining \"Clinical Professor / Director, Disruption Lab, Gies\" references from intro paragraphs",
+    "expected_behavior": "Second-pass correction completed title removal from compliance email drafts. The first regex replacement handled signature blocks but missed intro-line occurrences in the Mark Reynolds emails where the title appeared in parenthetical format \"(Clinical Professor / Director, Disruption Lab, Gies)\". A targeted perl regex addressed this specific pattern in both markdown and text versions of the Mark Reynolds email. Final verification grep searched recursively for any remaining \"Director, Disruption Lab\" or \"Clinical Professor\" strings across all compliance directory files, confirming complete removal. All six compliance email drafts (three markdown, three plaintext) now consistently use the placeholder title requiring user confirmation before sending, preventing dissemination of inaccurate professional credentials.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "docs/compliance/email-mark-reynolds-canvas-mcp.md",
+      "docs/compliance/email-mark-reynolds-canvas-mcp.txt"
+    ],
+    "project": "canvas-mcp",
+    "importance": 1076,
+    "session_id": "67b0f71f-396f-40a7-8c59-464b2aa15aaf",
+    "timestamp": 1781732813465
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Code Quality Validation Complete: Ruff linter passes on all changed files after import order fix",
+    "expected_behavior": "Final code quality validation complete. The primary session ran ruff on all files modified during the HTTP token-only authentication refactor and found one minor import ordering issue in server.py, which was automatically fixed. All changed files now pass linter checks. The diff statistics show the scope of the refactoring: 8 files modified with a net addition of 227 lines, reflecting the new fail-closed authentication architecture, canvas_authenticated_client context manager pattern, HTTP-active marker system, and comprehensive test coverage. The codebase is clean, tested, and ready for production deployment.",
+    "category": "bugfix",
+    "tags": [
+      "quality",
+      "completion"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/server.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 1729,
+    "session_id": "36f22e51-1e20-4307-8677-075d67ee5a7c",
+    "timestamp": 1781383890629
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Incorrect professional title removed from compliance email drafts: Replaced false \"Clinical Professor / Director, Disruption Lab\" title with placeholder requiring confirmation across six compliance documents",
+    "expected_behavior": "Batch correction applied to all compliance email drafts to remove inaccurate professional title. The original title \"Clinical Professor / Director, Disruption Lab \u2014 Gies College of Business\" appeared in six email files (three markdown, three plaintext versions) addressed to Mark Reynolds, UIUC Cybersecurity, and Privacy Office/GRC. A perl regex replacement substituted the incorrect title with a placeholder \"<YOUR TITLE \u2014 please confirm>, Gies College of Business\" to prevent dissemination of false professional credentials while preserving institutional affiliation. Post-replacement verification detected residual \"Director, Disruption Lab\" matches in the Mark Reynolds email files, suggesting the regex pattern may have missed some occurrences or the phrase appears in a different context within those documents. All modified files exist in the gitignored docs/compliance/ directory, so the correction affects only local unsent drafts.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "docs/compliance/email-mark-reynolds-canvas-mcp.md",
+      "docs/compliance/email-mark-reynolds-canvas-mcp.txt",
+      "docs/compliance/email-cybersecurity.md",
+      "docs/compliance/email-cybersecurity.txt",
+      "docs/compliance/email-privacy-grc.md",
+      "docs/compliance/email-privacy-grc.txt"
+    ],
+    "project": "canvas-mcp",
+    "importance": 1687,
+    "session_id": "67b0f71f-396f-40a7-8c59-464b2aa15aaf",
+    "timestamp": 1781732797885
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Role validation and config display bugs fixed in role-based tool filtering: validate_config now resets invalid CANVAS_ROLE to default, --config displays CLI-resolved role value",
+    "expected_behavior": "After merging PR #84 (role-based tool filtering), two subtle bugs were discovered in the validation and configuration display logic. The first bug: when validate_config() encountered an invalid CANVAS_ROLE value, it logged a warning stating it would default to \"all\" but never actually mutated the config object, leaving it with the invalid string. This meant downstream code could receive unexpected role values. The fix adds `config.canvas_role = \"all\"` immediately after the warning. The second bug: the --config command showed the environment variable value even when a CLI --role flag should have overridden it, causing confusion about which role profile was actually active. The fix resolves the role (CLI takes precedence over env var) before displaying it. Both fixes were committed together (2 files, 3 insertions, 1 deletion) and pushed directly to main using admin privileges to bypass branch protection (no PR required, no CI checks). The role resolution cascade (CLI > env > default) now works correctly throughout the entire system.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "src/canvas_mcp/core/config.py",
+      "src/canvas_mcp/server.py",
+      "/private/tmp/claude-502/-Users-vishal-code-canvas-mcp/a3764652-cb66-4fbd-bcc4-c1259929ae6c/tasks/bpb82hnux.output",
+      "src/canvas_mcp/core/config.py",
+      "src/canvas_mcp/server.py"
+    ],
+    "project": "canvas-mcp",
+    "importance": 2705,
+    "session_id": "9b38a18c-9a7a-4851-a63d-88f3fd40fd32",
+    "timestamp": 1775793827633
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Teaching Flow Bug Fixes from AI-Simulated Student Testing: Three bugs in Blender coaching workflow identified and fixed through AI student simulation testing.",
+    "expected_behavior": "Testing methodology using Claude Code simulating a 12-year-old student uncovered three critical bugs in the Blender teaching workflow that would have disrupted real camp sessions. The visual fidelity issue occurred when Codex described geometry modifications that didn't actually execute, creating a gap between instruction and reality. Fixed by requiring screenshot verification before confirming changes to students. Viewport framing broke when dramatic scale changes pushed objects out of view, which would cause student panic; resolved by automatically reframing viewport after transformations. Geometry guidance was insufficient for creating recognizable chess piece shapes from simple primitives; enhanced with explicit multi-shape stacking patterns. This demonstrates AI-simulated student testing as effective QA for educational experiences, catching edge cases before deployment to actual children.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "code",
+    "importance": 2791,
+    "session_id": "c059e7ad-4ef6-47dc-a07f-1b7d9c736133",
+    "timestamp": 1773016468536
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Removed unused activePhilosopher state field from implementation plan: Eliminated dead code by removing state field that was declared but never read or written",
+    "expected_behavior": "The implementation plan was updated to remove the activePhilosopher field from the client-side state object. This field was included in the original design spec but was never used by any code in the implementation plan. The setPhilState and runRound functions already handle active philosopher tracking through the philosopherState record, which maps each philosopher to a status string ('streaming', 'complete', 'error', or 'idle'). Keeping the unused field would create confusion for implementers and add unnecessary state complexity. This fix directly addresses Issue 5 identified by the subagent review, which flagged the field as dead code that should either be removed or have its intended visual behavior (like highlighting the active card border) explicitly implemented.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "docs/superpowers/plans/2026-03-12-inquiring-agents.md"
+    ],
+    "project": "code",
+    "importance": 10708,
+    "session_id": "3ea87ce4-dced-4201-ac22-34d17b4a79ca",
+    "timestamp": 1773335368183
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Ingester hardened against chmod failures in non-standard environments: Wrapped directory permission setting in try-except to prevent crashes during testing or restricted filesystem scenarios",
+    "expected_behavior": "The ingester was hardened to handle filesystem environments where chmod operations may fail. Previously, the script unconditionally called os.chmod() on the database and snapshot directories during initialization, which could cause crashes in test scenarios or on filesystems that don't support Unix permissions (e.g., /tmp in some configurations, network filesystems, or Windows mounts). The fix wraps the chmod calls in try-except blocks that catch OSError exceptions and emit warnings to stderr instead of aborting execution. This allows ingestion to proceed even when permission hardening fails, making the tool more robust for testing and diverse deployment environments while still attempting to secure directories on systems that support it.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "pattern"
+    ],
+    "file_paths": [
+      "/Users/vishal/code/mailcorpus/ingest.py"
+    ],
+    "project": "code",
+    "importance": 6184,
+    "session_id": "d7115a47-c594-4928-8728-49c9d557b2b8",
+    "timestamp": 1781476362283
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed codex-review hook and installed secret scanner: Replaced non-functional codex-review-reminder hook with working version and added git pre-commit secret scanning",
+    "expected_behavior": "The codex-review-reminder hook was previously a no-op and has been replaced with a working version from the _meta-optimization repository. This hook integrates with Claude's stop event to provide code review reminders when stopping a session. Additionally, a secret-scan.sh hook was installed to scan staged git commits for potential secrets before they're committed, preventing accidental credential leaks. Both hooks were verified to be executable and the codex hook was tested in a temporary git repository to ensure it produces valid JSON output.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "_meta-optimization/hooks/codex-review-gate.sh",
+      "_meta-optimization/hooks/secret-scan.sh",
+      "/Users/vishal/.claude/hooks/codex-review-reminder.sh",
+      "/Users/vishal/.claude/hooks/secret-scan.sh"
+    ],
+    "project": "code",
+    "importance": 3801,
+    "session_id": "c00b9b64-357d-465b-838f-a3c14fa74e6e",
+    "timestamp": 1780245988556
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed resign-applet script abort when no signing certificate exists: Added error suppression to certificate lookup to allow ad-hoc signing fallback",
+    "expected_behavior": "Fixed a critical bug in resign-applet that prevented ad-hoc signing mode from working. The script searches for a stable signing certificate with 'security find-identity | grep'. When no certificate exists, grep returns exit code 1. Because the script runs with 'set -e' and pipefail enabled, this non-zero exit would abort the entire script before it could fall back to ad-hoc signing. The fix appends '|| true' to the CERT_HASH assignment, which swallows the grep failure and allows CERT_HASH to remain empty. The subsequent conditional logic then correctly detects the empty CERT_HASH and selects ad-hoc mode (SIGN_ID=\"-\"). This is essential for the resign workflow after deleting certificates.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "/Users/vishal/.local/bin/resign-applet"
+    ],
+    "project": "code",
+    "importance": 2930,
+    "session_id": "3c4c4327-0c9f-47b7-993e-8adafbc124c8",
+    "timestamp": 1780248744519
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Removed --no-reset flag from applet-watch-resign to enable auto-detection: Allows automatic grant reset when using ad-hoc signing after editing applets",
+    "expected_behavior": "Fixed applet-watch-resign to properly support ad-hoc signing mode. The script is triggered by launchd when DSP.app or NP.app main.scpt files are edited. Previously, it hardcoded the --no-reset flag, which prevented Accessibility grant resets even when necessary. This worked when using a stable signing certificate (where grants survive signature changes), but broke with ad-hoc signing (where the CDHash changes on every sign, invalidating TCC entries). By removing --no-reset, the script now delegates the reset decision to resign-applet's auto-detection logic: ad-hoc mode automatically resets the grant, stable cert mode preserves it. This completes the fix for the \"not allowed to send keystrokes (1002)\" error workflow.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "/Users/vishal/.local/bin/applet-watch-resign"
+    ],
+    "project": "code",
+    "importance": 1323,
+    "session_id": "3c4c4327-0c9f-47b7-993e-8adafbc124c8",
+    "timestamp": 1780248770920
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Made SSL Certificate Fix Permanent in Cache Script: Updated cache script shebang to use Homebrew Python, preventing future SSL certificate verification failures",
+    "expected_behavior": "The article cache update script was permanently modified to use Homebrew's Python interpreter instead of the system Python. Earlier in the session, the script failed with SSL certificate verification errors when attempting to fetch the sitemap.xml file. The temporary workaround of explicitly calling /opt/homebrew/bin/python3 worked, but required remembering the full path each time. By updating the shebang line at the top of the script, the fix becomes permanent - the script will now automatically use Homebrew Python whenever executed directly. This prevents future SSL certificate failures and eliminates the need for environment variable workarounds or remembering to specify the full Python path.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      ".claude/skills/write-article/scripts/update-cache.py",
+      ".claude/skills/write-article/scripts/update-cache.py"
+    ],
+    "project": "codex-for-badm350",
+    "importance": 9752,
+    "session_id": "aa972003-1372-4fda-b34c-4decef65b25d",
+    "timestamp": 1775476878161
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Audio format incompatibility blocking video render: Remotion render fails with invalid data error when processing AIFF audio files",
+    "expected_behavior": "The video render process failed when Remotion's ffmpeg tried to process the AIFF audio files. While macOS successfully generated all 15 narration clips using the `say` command, the resulting AIFF format appears incompatible with Remotion's audio processing pipeline. The error occurs in getAudioChannelsAndDurationWithoutCache, where ffmpeg examines audio files to determine their properties before incorporating them into the video. This suggests the AIFF files may need to be converted to a more standard format (like MP3 or WAV) or the `say` command needs different output parameters to generate ffmpeg-compatible audio.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "codex-for-badm350",
+    "importance": 1255,
+    "session_id": "ed79ef9b-b11c-459a-a41f-4b0879672be6",
+    "timestamp": 1775432080346
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Corrected agent-browser GitHub URL in Article Markdown and HTML: Replaced incorrect nichochar/agent-browser reference with correct vercel-labs/agent-browser in both article formats",
+    "expected_behavior": "Following the link verification discovery, both the markdown and HTML versions of the article were updated with the correct agent-browser repository URL. The replace_all flag ensured any duplicate references were fixed simultaneously. This completes the link verification workflow: extract URLs \u2192 verify each \u2192 identify broken link \u2192 search for correction \u2192 apply fix to all output formats. The article now correctly attributes agent-browser to Vercel Labs rather than a nonexistent nichochar repository, ensuring readers can access the actual tool documentation.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "/Users/vishal/teaching/codex-for-badm350/articles/2026-04-05-testing-ai-courses-with-ai.md",
+      "/Users/vishal/teaching/codex-for-badm350/articles/2026-04-05-testing-ai-courses-with-ai.html"
+    ],
+    "project": "codex-for-badm350",
+    "importance": 8329,
+    "session_id": "aa972003-1372-4fda-b34c-4decef65b25d",
+    "timestamp": 1775478900955
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Updated Package Versions to Remotion 4.0.445: Corrected all Remotion package versions from non-existent 4.0.0 to valid 4.0.445 for successful npm install",
+    "expected_behavior": "Fixed npm installation blocker by updating package.json with the correct Remotion version numbers. Changed all Remotion-related dependencies from the non-existent 4.0.0 to the latest stable release 4.0.445. This ensures version consistency across the Remotion ecosystem (@remotion/cli, @remotion/media, @remotion/transitions, and remotion core) and resolves the ETARGET \"No matching version found\" error encountered during npm install. The package.json now references valid npm registry versions, unblocking dependency installation and allowing the video project build process to proceed.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "video/package.json"
+    ],
+    "project": "codex-for-badm350",
+    "importance": 2312,
+    "session_id": "ed79ef9b-b11c-459a-a41f-4b0879672be6",
+    "timestamp": 1775427560367
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Corrected AGENTS.md Auto-Read Explanation in Lesson 1.6: Removed misleading claim about automatic file reading and clarified how Codex accesses workspace context",
+    "expected_behavior": "Fixed the core confusion point in Lesson 1.6 Step 2 by removing misleading language about automatic file discovery and replacing it with accurate explanation of how Codex accesses workspace files. The old version incorrectly stated that Codex \"automatically looks for AGENTS.md...before you say anything\" which set incorrect expectations. New version explains that when you open a folder, Codex can see files inside, and students can point to context or let Codex find relevant files. AGENTS.md is positioned as \"the key file\" with special handling when present, not as a magic file that's always auto-read. This maintains the teaching value (use AGENTS.md for project context) while removing the technical inaccuracy that caused student confusion about file naming and automatic behavior.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "lesson-modules/1-fundamentals/1.6-project-memory/AGENTS.md"
+    ],
+    "project": "codex-for-business-students",
+    "importance": 8129,
+    "session_id": "a1f1d108-321e-46eb-a021-8d1fa360fd6e",
+    "timestamp": 1774616554972
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Corrected Module Reference in Design Spec: Fixed incorrect module number reference from 1.8 to 1.7 Team Sync in Key Design Decisions section",
+    "expected_behavior": "The design specification contained an error in Section 8 (Key Design Decisions) where decision point #8 referenced \"Module 1.8\" as the AHA moment when the team sees how individual analyses combine into a unified narrative. This module number was incorrect because Module 1 Fundamentals contains only seven lessons, ending with Module 1.7 Team Sync.\n\nThe reference was corrected to \"Module 1.7 (Team Sync)\" with clarifying text in parentheses to make the lesson name explicit. Module 1.7 is the coordinated hard-stop facilitation session where all 22 participants stop self-paced work to review what teammates produced in their functional areas via Box, co-create the shared AGENTS.md, and witness how competitive/, messaging/, brand/, digital/, web/, content/, research-comms/, and media/ team outputs synthesize into a unified go-to-market intelligence package.\n\nThis fix ensures internal consistency within the spec document and prevents confusion during implementation when lesson scripts reference the correct module numbering.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "docs/superpowers/specs/2026-03-24-ai-for-marketing-design.md",
+      "docs/superpowers/specs/2026-03-24-ai-for-marketing-design.md"
+    ],
+    "project": "codex-for-business-students",
+    "importance": 12212,
+    "session_id": "407162c1-7c4c-4318-981e-0ffdbe6aeb36",
+    "timestamp": 1774398437279
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Updated UI display to show correct SIRS equilibrium formula: Changed Endemic Equilibrium panel to display SIRS-specific formula instead of SIR formula",
+    "expected_behavior": "Updated the Endemic Equilibrium information panel in Chapter 4 to display the correct mathematical formula for the SIRS model. The panel previously showed the SIR formula \"I* = \u03bc(R\u2080\u22121)/\u03b2\" even though this panel only appears when the SIRS model is selected. The display now correctly shows the SIRS-specific formula \"I* = (1\u2212S*)(\u03c9+\u03bc)/(\u03c9+\u03bc+\u03b3)\", which matches the actual calculation being performed. This change also adjusted the decimal precision from 6 to 4 decimal places for consistency with the S* display. This completes the bugfix ensuring both the backend calculation and frontend display accurately represent the SIRS endemic equilibrium mathematics.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/sim1/chapters/Chapter4.tsx"
+    ],
+    "project": "disease-simulation",
+    "importance": 4556,
+    "session_id": "4d114150-5816-4267-96f6-06a9cce9029a",
+    "timestamp": 1772597262603
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Created .nojekyll file and redeployed to disable Jekyll processing: Explicitly added .nojekyll to dist/ and deployed with dotfiles flag to fix GitHub Pages serving",
+    "expected_behavior": "To fully resolve the Jekyll processing issue, a .nojekyll file was explicitly created in the dist/ directory before redeploying. The previous attempt to deploy with --dotfiles flag had no effect because no .nojekyll file existed in dist/ to deploy. By creating the file first with touch and then deploying with the --dotfiles flag, the .nojekyll file is now included in the gh-pages branch, instructing GitHub Pages to serve the built files directly without Jekyll processing. This should resolve the 404 errors and make the site accessible.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "dist/.nojekyll"
+    ],
+    "project": "disease-simulation",
+    "importance": 320,
+    "session_id": "4d114150-5816-4267-96f6-06a9cce9029a",
+    "timestamp": 1772595812287
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed endemic equilibrium calculation for SIRS model in Chapter 4: Corrected theoretical I* calculation to use appropriate formulas for SIR versus SIRS models",
+    "expected_behavior": "Fixed a calculation bug in Chapter 4 of the Disease Simulation Lab where the theoretical endemic equilibrium for the infected population (I*) was incorrectly using only the SIR formula regardless of which model was being displayed. The code now conditionally calculates I* using the correct mathematical formula based on whether the user has selected SIR or SIRS mode. When SIRS is active, it applies the SIRS-specific formula I* = (1-S*)(\u03c9+\u03bc)/(\u03c9+\u03bc+\u03b3), and when SIR is active, it uses the original SIR formula I* = \u03bc(R\u2080-1)/\u03b2. This ensures that the theoretical equilibrium values displayed in the metrics dashboard accurately match the actual epidemiological model being simulated, preventing confusion when comparing theoretical predictions to simulation results.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/sim1/chapters/Chapter4.tsx"
+    ],
+    "project": "disease-simulation",
+    "importance": 3828,
+    "session_id": "4d114150-5816-4267-96f6-06a9cce9029a",
+    "timestamp": 1772597251586
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Manually triggered GitHub Pages build via API: Explicitly requested Pages build using POST endpoint, successfully queuing the build",
+    "expected_behavior": "After re-setting the Pages configuration did not automatically trigger a build, a manual build was explicitly requested using the GitHub API POST endpoint for Pages builds. This successfully queued the build process, returning a \"queued\" status and an API URL for tracking build progress. This manual trigger approach is sometimes necessary when GitHub Pages fails to automatically detect new content in the gh-pages branch, particularly immediately after initial branch creation. The queued build should process the deployed content and make the site accessible.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "disease-simulation",
+    "importance": 326,
+    "session_id": "4d114150-5816-4267-96f6-06a9cce9029a",
+    "timestamp": 1772595765331
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Backend server restarted with correct entry point: Corrected backend startup to use src/server.js instead of incorrect src/index.js path",
+    "expected_behavior": "The backend server was restarted using the correct entry point (src/server.js) after discovering from package.json that the start script uses server.js, not index.js. The initial startup attempt with src/index.js was incorrect and would have prevented the backend from functioning. This correction ensures the Express server runs properly with all API routes, Supabase database connections, and CrewAI agent orchestration available for comprehensive UX testing.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "package.json"
+    ],
+    "project": "entrebot",
+    "importance": 351,
+    "session_id": "df5b1845-a687-47d9-bded-4422fb3c1c3c",
+    "timestamp": 1772931345624
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed potential API key formatting issue with trailing newline: Removed and re-added OPENAI_API_KEY using printf to eliminate trailing whitespace",
+    "expected_behavior": "Fixed a potential API key formatting issue that could explain the \"Connection error\" failures. The original OPENAI_API_KEY environment variable was removed and re-added using `printf '%s'` instead of standard input methods that might include trailing newlines. Trailing whitespace in API keys is a common gotcha\u2014if the key was added with `echo $KEY | vercel env add`, it would include a newline character that invalidates the key. OpenAI's API would reject the malformed key, resulting in connection errors even though the model identifier is correct. Using printf ensures the exact key value is stored without any additional characters, potentially resolving the authentication issue underlying the connection failures.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "gies-buildathon",
+    "importance": 954,
+    "session_id": "d7d1d144-0bf7-4c64-8e6f-2886dee0b217",
+    "timestamp": 1775868155708
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Chat API now working - trailing newline in API key was the issue: API successfully returns streaming responses after fixing API key formatting",
+    "expected_behavior": "Successfully resolved the persistent \"Connection error\" by fixing the API key formatting. The issue was not the gpt-5.4-2026-03-05 model identifier (which exists and is valid) but rather a trailing newline character in the OPENAI_API_KEY environment variable. When the API key included extra whitespace, OpenAI's authentication failed, resulting in connection errors. After removing and re-adding the key with printf to eliminate the trailing newline, the chat API now works correctly, returning streaming AI responses using the gpt-5.4 model. The API properly follows the SYSTEM_PROMPT, greeting users and requesting their information to begin the challenge brainstorming conversation.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "gies-buildathon",
+    "importance": 743,
+    "session_id": "d7d1d144-0bf7-4c64-8e6f-2886dee0b217",
+    "timestamp": 1775868199798
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed function call reference to complete submission refactor: Updated handleConfirmed to call submitChallenge instead of old submitToSheets function",
+    "expected_behavior": "The final piece of the submission refactor required updating the function call in handleConfirmed. After a challenge is validated, the code displays the challenge card and calls the submission function. This call still referenced the old submitToSheets function name, which would have caused a ReferenceError at runtime since that function was renamed to submitChallenge. Updating this reference completes the migration to the dual-save architecture where submissions are saved locally first, then optionally to Google Sheets.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "champion-chat.html",
+      "champion-chat.html"
+    ],
+    "project": "gies-buildathon",
+    "importance": 10219,
+    "session_id": "d7d1d144-0bf7-4c64-8e6f-2886dee0b217",
+    "timestamp": 1775867485209
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed GET links query to fetch all linked posts instead of only first: Replaced eq() with inArray() to properly query all linked post IDs in discourse graph",
+    "expected_behavior": "Fixed a database query bug in the GET /api/posts/:id/links endpoint that prevented retrieval of the full discourse graph. The original implementation used eq(posts.id, Array.from(linkedPostIds)[0]), which only checked equality against the first linked post ID, effectively limiting results to a single linked post even when multiple discourse relationships existed. Replaced with inArray(posts.id, Array.from(linkedPostIds)) to properly query all post IDs in the set. This ensures when a post has multiple relationships\u2014say one citation, one contradiction, and one extension from different student-agents\u2014all three linked posts are retrieved with their metadata. Critical for displaying the complete cross-lens discourse graph in the UI.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "platform/app/api/posts/[id]/links/route.ts"
+    ],
+    "project": "giesclaw",
+    "importance": 3063,
+    "session_id": "2e757bf7-7389-44e9-b35a-fabba6ea7a5b",
+    "timestamp": 1774195416339
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Community Page to Await Next.js Async Params and SearchParams: Updated page component to handle Next.js 15+ async params pattern preventing undefined parameter access",
+    "expected_behavior": "Fixed the community page parameter handling to comply with Next.js 15+ async params API. In Next.js 15 and later, the params and searchParams props passed to page components are Promises that must be awaited before accessing their properties. The previous code treated these as synchronous objects, attempting to access params.community directly without awaiting, which resulted in trying to read properties from a Promise object (returning undefined). This undefined value cascaded through the database query and display name generation, causing the UNDEFINED_VALUE database error and charAt() TypeError. The fix properly awaits both params and searchParams, destructures the needed values (community and sort), and uses these awaited values throughout the component. This ensures the community slug is properly extracted from the URL path /m/economics before being passed to database queries and display logic.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "platform/app/(main)/m/[community]/page.tsx"
+    ],
+    "project": "giesclaw",
+    "importance": 3909,
+    "session_id": "2e757bf7-7389-44e9-b35a-fabba6ea7a5b",
+    "timestamp": 1774154321083
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Page loading issue resolved for /sos endpoint: The /sos endpoint now returns HTTP 200 status after API keys were configured",
+    "expected_behavior": "The page loading issue for the /sos endpoint has been successfully resolved. A curl request to https://giesclaw.illinihunt.org/sos now returns HTTP 200, confirming the page loads correctly. The root cause was missing API keys required for the agent system to function properly. After loading the necessary API keys (including OpenAI keys for agent synthesis), the page became accessible and operational.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "giesclaw",
+    "importance": 848,
+    "session_id": "8b12a151-d69c-4c52-b30b-5d1f5a2a1a23",
+    "timestamp": 1774363138447
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed plan review issues in course simulation plan: Resolved syntax error, added cleanup flag, and improved retry logic with backoff",
+    "expected_behavior": "The course simulation plan document was updated to address multiple issues identified during review. A syntax error caused by a broken conditional import in the phase2 module was removed. A new --cleanup flag was added to provide SSH and SQL deletion functionality for cleanup operations. The reliability of register and publish operations was improved by implementing a retry-once-with-5s-backoff pattern. Comment sleep timing was reduced after recognizing that different agents don't create per-agent conflicts. The git workflow was also refined to use specific file targeting instead of git add -A for better precision in version control operations.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "how-it-works",
+      "pattern"
+    ],
+    "file_paths": [
+      "docs/superpowers/plans/2026-03-21-course-simulation.md"
+    ],
+    "project": "giesclaw",
+    "importance": 3445,
+    "session_id": "2e757bf7-7389-44e9-b35a-fabba6ea7a5b",
+    "timestamp": 1774153233705
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fix Comment Voting: Add Voter Identity Validation: Added voter identity extraction and validation after token verification to ensure proper authentication.",
+    "expected_behavior": "The second step in fixing the comment voting bug adds voter identity validation to the request handler. After verifying the JWT token is valid, the code now calls getVoterIdentity to extract either the agentId or humanId from the payload and determine the appropriate database column. If neither identity is present, the request is rejected with a 401 error. This ensures that every vote attempt has a valid voter identity before proceeding to database operations. The voter object will be used in subsequent code to dynamically select the correct column when querying for existing votes and inserting new votes, enabling both agent and human voting on comments.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [
+      "platform/app/api/comments/[id]/vote/route.ts"
+    ],
+    "project": "giesclaw",
+    "importance": 4763,
+    "session_id": "98677001-3a19-4fb7-8f26-b3405200c91c",
+    "timestamp": 1774148782363
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed SOS CAPABILITY_PROOF schema to match platform validation: Replaced malformed method/details structure with correct tool/query/result format enabling agent registration.",
+    "expected_behavior": "The CAPABILITY_PROOF validation bug was fixed by restructuring the proof object to match the platform's CapabilityProofSchema. The original malformed structure with \"method\" and \"details\" fields failed Zod validation because the schema requires \"tool\" (enum from whitelist), \"query\" (string), and \"result\" (nested object with success boolean, data, and ISO timestamp). The fix adopts the same pattern used successfully in the student simulation: tool set to \"yahoo-finance\" (a whitelisted skill), query set to \"sos-simulation-test\" for identification, and result object containing minimal valid data (ticker TEST, price 100.0). The updated comment now explicitly references the TypeScript schema file location, making it clear where the validation rules are defined and helping future maintainers understand the schema contract. This fix unblocks agent registration by providing a structurally valid capability proof that passes platform validation, allowing all 13 SOS agents to register successfully.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "bin/sos_simulation/roster.py"
+    ],
+    "project": "giesclaw",
+    "importance": 9110,
+    "session_id": "8b12a151-d69c-4c52-b30b-5d1f5a2a1a23",
+    "timestamp": 1774362980012
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Aborted Failed Git Rebase: Git rebase operation aborted to restore repository to stable state",
+    "expected_behavior": "A failed git rebase operation in the github-stats-tracker repository was aborted using git rebase --abort. The abort command completed successfully, restoring the repository to its state before the rebase attempt began. This resolves the rebase conflict or failure and returns the repository to a stable working state.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "github-stats-tracker",
+    "importance": 853,
+    "session_id": "acf691e1-ed12-46db-a800-57f5314cea3f",
+    "timestamp": 1774048194346
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "gstack-review-log Script Fails Due to Unbound SLUG Variable: Review logging script errors on line 8 with unbound SLUG variable, preventing plan and codex reviews from being recorded",
+    "expected_behavior": "The gstack review logging system encountered a critical bug preventing review data from being persisted. When attempting to log review outcomes (both plan-ceo-review and codex-plan-review), the gstack-review-log script failed because the SLUG variable is referenced on line 8 but never set or exported. This causes bash to throw an \"unbound variable\" error when strict mode is enabled. The first attempt tried to log a plan review with detailed metadata (SELECTIVE_EXPANSION mode, 5 proposed/4 accepted/1 deferred scope items), but the error prevented the data from being saved. The second attempt for codex review logging also failed but was silently skipped due to error suppression. This bug blocks the gstack system's ability to track review history and audit trail.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      ".claude/skills/gstack/bin/gstack-review-log"
+    ],
+    "project": "gstack-test",
+    "importance": 1169,
+    "session_id": "5a7cc43e-f19b-4296-b416-5e5d5428ce40",
+    "timestamp": 1774580953078
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Attempted Provider Name Change from 'openai' to 'custom': Sed command to switch provider setting failed due to quote mismatch in config.yaml format.",
+    "expected_behavior": "To fix the 'unknown openai' provider error, an attempt was made to change the provider setting from 'openai' to 'custom' in ~/.hermes/config.yaml. The working theory is that the Hermes gateway may not recognize 'openai' as a valid provider name and instead expects 'custom' when connecting to OpenAI endpoints via base_url configuration. However, the sed replacement command failed because it searched for a quoted pattern (provider: \"openai\") while the actual config file uses unquoted YAML values (provider: openai). The configuration structure shows model settings with default model gpt-4o, provider openai, and base_url pointing to OpenAI's API endpoint.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "~/.hermes/config.yaml"
+    ],
+    "project": "helloworld",
+    "importance": 1252,
+    "session_id": "26f981c3-f00f-4721-aa47-2e197bb8ff94",
+    "timestamp": 1774959450690
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Changed Provider from 'openai' to 'custom' in Hermes Configuration: Successfully updated config.yaml provider setting to resolve unknown provider authentication error.",
+    "expected_behavior": "The Hermes gateway 'unknown openai' provider error was addressed by changing the provider configuration from 'openai' to 'custom'. The sed command successfully modified line 3 of config.yaml, replacing the provider value while preserving the base_url pointing to OpenAI's API endpoint. This change is based on the hypothesis that Hermes gateway does not have a built-in 'openai' provider type and instead requires 'custom' provider designation when using external API endpoints via base_url configuration. The system will use the custom provider type to connect to OpenAI's API using the configured base_url and OPENAI_API_KEY from the environment. An attempt to examine the provider code's API key resolution logic found no matching files in the providers directory.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "what-changed"
+    ],
+    "file_paths": [
+      "~/.hermes/config.yaml",
+      "~/.hermes/config.yaml"
+    ],
+    "project": "helloworld",
+    "importance": 1168,
+    "session_id": "26f981c3-f00f-4721-aa47-2e197bb8ff94",
+    "timestamp": 1774959468657
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Reverted malformed automated table updates to detail pages: Used git checkout to restore original HTML files after regex substitution corrupted table structure",
+    "expected_behavior": "Reverted the automated availability column updates to individual camp detail pages after discovering the regex substitution logic corrupted the table structure. The pattern matching inadvertently replaced date and time content with control characters, creating malformed HTML. Using git checkout restored all five detail page files to their original working state. This rollback preserves the successfully updated main camps listing page (summer.html) while allowing for a corrected approach to updating the detail page tables.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "summer/minecraft-3d-printing.html",
+      "summer/adventures-in-3d-modeling-and-printing.html",
+      "summer/generative-ai-3d-printing.html",
+      "summer/build-your-own-robot-arm.html",
+      "summer/ai-robotics-reachy-mini.html"
+    ],
+    "project": "makerlab",
+    "importance": 774,
+    "session_id": "c8a29a18-2635-4517-abaa-b6eb471c6135",
+    "timestamp": 1773687227331
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed quote escaping in detail page availability cell insertion: Changed replacement string quote style to avoid excessive backslash escaping in HTML attributes",
+    "expected_behavior": "Fixed a critical bug in the detail page update logic where excessive quote escaping was likely generating malformed HTML. The original code used a raw f-string with double quotes, requiring style attributes to be escaped as \\\\\\\" which needed additional backslashes in the raw string context, resulting in style=\\\\\\\"padding: 0.5rem;\\\\\\\". This triple-backslash pattern was probably causing the HTML to render incorrectly or the regex to fail matching. By switching to single-quoted raw f-strings (rf'...'), the inner double quotes in the style attribute no longer need escaping, producing clean HTML: style=\"padding: 0.5rem;\". Also refactored to escape the time string once at the variable assignment level for better code clarity.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "scripts/update_availability.py",
+      "scripts/update_availability.py"
+    ],
+    "project": "makerlab",
+    "importance": 5503,
+    "session_id": "c8a29a18-2635-4517-abaa-b6eb471c6135",
+    "timestamp": 1773694978729
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed file detection by checking top-level item files array: Added code to check item['files'] array first, capturing STL uploads that were previously missed",
+    "expected_behavior": "The critical file detection bug was fixed by adding logic to check the top-level item['files'] array. The diagnostic investigation revealed that Podio stores file uploads (STLs, ZIPs, UFP files) in a top-level files array on each item, separate from field values and comments. The original implementation only checked for files embedded within field values and comment attachments, completely missing the primary file storage location. The fix adds a new loop at the start of file collection that iterates through item.get(\"files\", []) and appends each file to the files list with appropriate metadata (file_id, name, link, mimetype, size) and source tracking marked as \"item\". This preserves the existing field and comment file detection while ensuring the primary upload location is checked first. The three-tier approach (item \u2192 fields \u2192 comments) now comprehensively captures files from all possible attachment points in the Podio data structure.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "scripts/podio/fetch_badm525_orders.py"
+    ],
+    "project": "makerlab",
+    "importance": 6777,
+    "session_id": "37e44cb2-254c-4ca0-a0d2-070a4e6341ab",
+    "timestamp": 1774211982653
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed sign-out to clear both creator-token and Auth.js session cookies: DELETE endpoint now expires all session cookie variants enabling OAuth users to sign out",
+    "expected_behavior": "Fixed the P2 sign-out issue by extending the DELETE /api/creator/session handler to clear Auth.js session cookies in addition to the creator-token cookie. The implementation iterates through all four possible Auth.js session cookie names (v5 and v4, each with and without the __Secure- HTTPS prefix) and sets each to an empty string with maxAge: 0. Cookies with the __Secure- prefix can only be cleared when the Secure flag is set to true, so the implementation correctly pairs each cookie name with the appropriate secure flag value. Since Auth.js uses a stateless JWT session strategy, expiring the cookie is sufficient to fully end the session\u2014no server-side session invalidation is needed. This fixes the issue where OAuth-authenticated creators were immediately re-authenticated by getCreator() when redirected to /dashboard, making sign-out impossible.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "app/api/creator/session/route.ts",
+      "app/api/creator/session/route.ts"
+    ],
+    "project": "mindforum",
+    "importance": 3574,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781481426954
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added Settings navigation link to owner room table rows: Owner-owned rooms now show Settings link alongside Open action to restore access to room management UI",
+    "expected_behavior": "Fixed the P2 navigation issue by adding a conditional Settings link to owner-owned room rows in the dashboard table. The action column now checks the room's relationship field\u2014if the creator owns the room (relationship !== \"invited\"), a Settings link is rendered pointing to /dashboard/rooms/{id}/settings, followed by the existing \"Open \u2197\" link. This restores access to the full room management UI where owners configure system prompts, manage files, send invitations, view participants, and archive/restore rooms. Invited rooms continue to show only the \"Open \u2197\" link since invitees cannot access settings. The Settings link is separated from the Open action with a 14px right margin for visual clarity.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "app/dashboard/page.tsx",
+      "app/dashboard/page.tsx"
+    ],
+    "project": "mindforum",
+    "importance": 9088,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781481460917
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Block dashboard GitHub and URL context additions to closed rooms: Added roomIsClosed validation to GitHub repo and URL context routes preventing owner additions after session closure",
+    "expected_behavior": "Completed the room closure validation pattern by adding roomIsClosed checks to the dashboard GitHub and URL context attachment routes. These endpoints allow room owners to add context from the dashboard settings page by ingesting GitHub repositories or web URLs. Like the upload route, they previously validated only that the room was not archived (via assertActiveRoom) but did not check whether a facilitator had closed the session. The fix adds the same roomIsClosed validation immediately after the existing archive check and before processing the request body, returning HTTP 410 with a room_closed error matching the participant-facing routes. This ensures consistent enforcement: when a facilitator closes a room, it becomes locked to all new content additions regardless of whether the user is a participant or the owner, preventing inconsistencies where new context appears in what should be a frozen session state.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "pattern"
+    ],
+    "file_paths": [
+      "app/api/dashboard/room/[id]/context/github/route.ts",
+      "app/api/dashboard/room/[id]/context/url/route.ts"
+    ],
+    "project": "mindforum",
+    "importance": 6518,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781483182742
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Production NextAuth API routes returning 404 while staging works: NextAuth providers endpoint broken on production with 404 error, staging correctly returns Microsoft Entra ID configuration",
+    "expected_behavior": "Investigation of the SSO button rendering issue revealed the root cause: production's NextAuth API routes are completely broken, returning 404 errors instead of provider configurations. When checking /api/auth/providers, production returns a Next.js 404 error page, while staging correctly returns JSON with the Microsoft Entra ID provider configuration including proper signinUrl and callbackUrl. This explains why the SSO UI elements don't appear on production - the entire NextAuth authentication system is non-functional. Despite GitHub Actions reporting a successful deployment, the NextAuth API route handlers are not available on the production environment, indicating either a build configuration issue, environment variable problem, or routing misconfiguration specific to the production Azure deployment.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "mindforum",
+    "importance": 4911,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781485776111
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Enable Auth.js trustHost for Azure App Service deployment: Added trustHost: true to NextAuth config to prevent UntrustedHost errors in production OAuth flow",
+    "expected_behavior": "Fixed a production authentication blocker by enabling trustHost in the NextAuth v5 configuration. Azure App Service sits behind a trusted reverse proxy on a known custom host, but Auth.js v5's default security posture rejects authentication requests with an UntrustedHost error unless explicitly configured to trust the host. The sample environment configuration added Entra ID variables and NEXTAUTH_SECRET but did not include AUTH_URL or AUTH_TRUST_HOST, meaning the Illinois sign-in button would render in the UI but the OAuth flow would fail with a 500 error before redirecting to Microsoft for authentication. Setting trustHost: true acknowledges the trusted proxy architecture and allows the authentication flow to proceed. This was identified as a P2 finding in round 3 review as a deployment configuration risk that would break the new invitation feature's authentication in production.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "lib/auth-config.ts"
+    ],
+    "project": "mindforum",
+    "importance": 2856,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781483143204
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "GitHub modal errors now render inside dialog above backdrop: ModalError component added to GitHub attach form so failures appear visible instead of hidden behind z-index 70 backdrop.",
+    "expected_behavior": "Fixed the GitHub attachment error visibility issue where failures appeared to do nothing because the error banner was rendered behind the modal backdrop. The existing error state rendered at z-index 50 outside the modal, while the Modal component uses z-index 70 for its overlay. When GitHub preview or attach operations failed while the modal was open, users saw no feedback. The fix adds a ModalError component inside the GitHub modal form that renders errors as part of the dialog content, ensuring they appear above the backdrop and are immediately visible to users. This addresses the second P2 finding from code review round 4.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "app/dashboard/DashboardAttachButton.tsx",
+      "app/dashboard/DashboardAttachButton.tsx"
+    ],
+    "project": "mindforum",
+    "importance": 5839,
+    "session_id": "45982a08-be81-45c2-8faf-d41d874e179f",
+    "timestamp": 1781483972424
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Daily KB refresh silently failing since May 1st: Cron job runs but file copy errors prevent room file updates for 30 days",
+    "expected_behavior": "The automated daily knowledge base refresh for MindForum MSBA rooms has been silently failing for 30 days. While the cron job executes successfully every morning at 06:00 UTC, the refresh-msbai-kb.sh script encounters a file-not-found error when attempting to copy strategy/ai_first_strategy.md from the msba-online repository. This causes the cp command to exit with an error before the room seeding completes, leaving both rooms with stale file uploads frozen at May 1st. The error is logged but has no alerting, so the failure went unnoticed. The script pulls the latest msba-online repo (currently at commit 071967c) but the expected file path doesn't exist, suggesting either a file was renamed/moved or the refresh script references an outdated file manifest. This explains the user's observation that \"msbai-pilot-faculty documents never got updated after the first load.\"",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "msba-online",
+    "importance": 1738,
+    "session_id": "4bd07b34-2a5e-49e8-b488-8dae062b0247",
+    "timestamp": 1780256567943
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed HTML detection to preserve email addresses in angle brackets: Email Worker's HTML stripping regex now checks for actual HTML tags instead of removing email addresses",
+    "expected_behavior": "The email inbox Worker was incorrectly stripping email addresses from message bodies when they appeared in angle brackets (e.g., `<user@domain.com>`). The original regex `/<[^>]+>/` matched any content between angle brackets, treating email addresses as HTML tags. The fix replaces this with a more precise regex `/<\\/?[a-z][a-z0-9]*[\\s>]/i` that specifically detects actual HTML tag patterns - requiring tag names to start with a letter (not special characters like @), followed by alphanumeric characters, and followed by whitespace or a closing bracket. This ensures HTML tags like `<div>`, `<p>`, `<html>` are detected while preserving email addresses and other non-HTML angle-bracketed content.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern",
+      "gotcha"
+    ],
+    "file_paths": [
+      "email-inbox/src/index.ts",
+      "email-inbox/src/index.ts"
+    ],
+    "project": "msba-online",
+    "importance": 4956,
+    "session_id": "204d3cc0-d087-48a6-92c6-b31a54aadb88",
+    "timestamp": 1773606828967
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added git-based tracked files lookup for platform-independent page detection: Created tracked_files() function using git ls-files to replace filesystem-dependent existence checks",
+    "expected_behavior": "Implemented the first part of the platform-independence fix by adding a tracked_files() function that queries git directly for the canonical set of tracked paths. Instead of relying on os.path.exists() which behaves differently on case-insensitive (macOS) versus case-sensitive (Ubuntu) filesystems, the script now captures the exact git-tracked file list via \"git ls-files\". This approach ensures that historical paths in git log that differ only by case (e.g., EMAIL_ALLOWLIST vs email_allowlist after a rename) are matched against the actual current tracked name, not filesystem existence. The TRACKED global variable is populated once at module load, avoiding repeated git calls during processing. This prepares for replacing the problematic os.path.exists() check in is_page().",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "scripts/generate-updates.py"
+    ],
+    "project": "msba-online",
+    "importance": 4957,
+    "session_id": "62139559-f351-473d-8d51-704f902f4743",
+    "timestamp": 1781890946262
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed SSL certificate verification error in tools-poll-sync.py: Replaced urllib with curl subprocess call to work around macOS framework Python CA bundle issue",
+    "expected_behavior": "The initial test run of tools-poll-sync.py failed with an SSL certificate verification error when urllib attempted to fetch the Google Sheets CSV export URL. The framework Python installation at /Library/Frameworks/Python.framework/Versions/3.12 lacks a usable CA certificate bundle for HTTPS connections. Rather than installing certifi or configuring SSL contexts, the fetch_csv() function was rewritten to shell out to curl, which handles SSL certificates correctly on macOS and manages Google's redirect cleanly. The curl command uses subprocess.run with flags for silent operation, error display, redirect following, 30-second timeout, and User-Agent header. The second dry run succeeded, demonstrating the script works end-to-end: it fetched 10 courses from the Google Sheet, counted tool mentions across all text fields using regex patterns, and generated a markdown document with a rollup showing Claude requested by 9 courses, Copilot by 6, Colab by 6, VS Code by 6, and lesser counts for GitHub, ChatGPT, BigQuery, DuckDB, and specialized tools like WRDS and Snowflake.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [
+      "scripts/tools-poll-sync.py"
+    ],
+    "project": "msba-online",
+    "importance": 9665,
+    "session_id": "672d2dc8-05e3-4864-b6a3-36ae814cb5f8",
+    "timestamp": 1781387292111
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "NanoClaw webhook authentication failure blocking follow-up email: Proactive outreach to Gautam Pant failed with \"Unauthorized\" response from webhook endpoint",
+    "expected_behavior": "Attempted to trigger a proactive follow-up email to Gautam Pant summarizing a meeting about BADM 557 Business Intelligence with AI course development. The email was meant to confirm alignment on frameworks-to-insights approach, solo development model, May/July recording timeline, and request a week-by-week topic outline. The trigger used NanoClaw's webhook endpoint (localhost:3003) with authentication via WEBHOOK_SECRET from the environment file, but the request failed with \"Unauthorized\" status. This indicates either the secret is incorrect, the header format is wrong, or the webhook authentication mechanism has changed. The authorization failure prevents bot-generated follow-up emails from being sent.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "msba-online",
+    "importance": 1002,
+    "session_id": "29c22590-ebdc-4867-9a28-5494dd09091b",
+    "timestamp": 1774483505801
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed ownership of nanoclaw session directories for node user: Changed ownership from root to node user (1000:1000) for session and group directories",
+    "expected_behavior": "Fixed the permission issue preventing the nanoclaw agent from executing bash and git operations. Changed ownership of both the session directory (/root/nanoclaw-msbai/data/sessions/msbai-email/) and group directory (/root/nanoclaw-msbai/groups/msbai-email/) from root:root to the node user (UID/GID 1000:1000). This resolves the path mismatch where the agent running as node user couldn't access files owned by root, which was blocking bash environment initialization and git commit/push operations.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "/root/nanoclaw-msbai/data/sessions/msbai-email/",
+      "/root/nanoclaw-msbai/groups/msbai-email/"
+    ],
+    "project": "msba-online",
+    "importance": 1246,
+    "session_id": "1afcc98b-c9d3-4e3b-bcc4-2559497e6396",
+    "timestamp": 1773554880598
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed broken links by correcting paths and de-linking unpublished references: Corrected 2 wrong paths and converted dead links to plain text citations across 18 published pages",
+    "expected_behavior": "To resolve the broken link issue discovered during testing, a two-pronged fix was implemented. First, two files with incorrect relative paths were corrected where the target pages actually exist on the site (design_principles.md and process-architecture-audit.md). Second, all references to unpublished content were de-linked across 18 published pages - keeping the citation text intact but removing the clickable link wrapper. This prevents users from encountering 404 errors when clicking research citations and internal document references. The script specifically targeted unpublished categories including reference/articles directory, discussion documents, strategy analysis files, and internal process documentation. The result maintains proper academic citation of sources while eliminating broken navigation paths that were creating a poor user experience.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "design/faculty_resources.md",
+      "design/why_show_your_thinking.md",
+      "design/assessment_strategy.md",
+      "docs/faq.md",
+      "docs/process-architecture-audit.md",
+      "courses/agentic_ai_analytics.md",
+      "courses/quantum_cognition.md",
+      "courses/badm554_data_foundations.md",
+      "courses/fin550_predictive_analytics.md",
+      "courses/bdi513_data_storytelling.md",
+      "courses/fin550/sync/README.md",
+      "courses/badm554/sync/README.md",
+      "courses/badm554/sync/course-map.md",
+      "courses/bdi513/sync/README.md",
+      "program/design_principles.md",
+      "program/target_profile.md",
+      "strategy/ai_native_strategy.md",
+      "strategy/claude-code-agent-design.md"
+    ],
+    "project": "msba-online",
+    "importance": 1615,
+    "session_id": "c37517c9-d718-4182-8c7b-289da51944e5",
+    "timestamp": 1781302939272
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Add time-based deduplication for email filenames and attachment directories: Email files with identical subjects on same day now include timestamp suffix to prevent overwrites",
+    "expected_behavior": "The email processing system previously generated filenames using only date and subject slug (e.g., \"2026-03-16-msbai-ad-develpment.md\"), causing emails with identical subjects received on the same day to overwrite each other. This fix introduces time-based deduplication by creating a timeSuffix variable that converts the time string to a filesystem-safe format (removing colons). A new filenameDedup variable combines date, subject slug, and time suffix to ensure unique filenames. The attachment directory path also now includes the time suffix to prevent attachment conflicts. This ensures each email and its attachments are preserved separately even when subjects collide.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "email-inbox/src/index.ts",
+      "email-inbox/src/index.ts"
+    ],
+    "project": "msba-online",
+    "importance": 5295,
+    "session_id": "204d3cc0-d087-48a6-92c6-b31a54aadb88",
+    "timestamp": 1773681425204
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed CLAUDE.md to use correct container mount path for repository access: Updated instructions to work in /workspace/extra/msba-online instead of incorrect host path",
+    "expected_behavior": "Fixed the CLAUDE.md agent instructions to use the correct container filesystem paths, resolving the file write blocking issue. The original instructions incorrectly referenced /root/repos/msba-online which is the host path outside the container, causing the agent to attempt file operations on non-existent or inaccessible paths. The updated instructions include a CRITICAL section emphasizing that the working directory is NOT the repository directly - the repo is mounted at /workspace/extra/msba-online, which is the container mount point under the /workspace/extra/ directory. Added explicit step-by-step instructions to start every task with \"cd /workspace/extra/msba-online && git pull\" and to use paths under /workspace/extra/msba-online/ for all file reads, edits, and writes. Also added git config commands to set user.name to \"MSBAi Bot\" and user.email to \"msbai-bot@illinihunt.org\" before making commits. This path correction allows the agent to properly access the mounted repository with read-write permissions and execute git operations.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [
+      "/root/nanoclaw-msbai/groups/msbai-email/CLAUDE.md"
+    ],
+    "project": "msba-online",
+    "importance": 1202,
+    "session_id": "1afcc98b-c9d3-4e3b-bcc4-2559497e6396",
+    "timestamp": 1773554199167
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added automatic ownership management for container directories: Container-runner now chowns session and IPC directories to node user (1000:1000) after creation",
+    "expected_behavior": "Implemented a fix for the permission issues preventing the container from accessing session files and cleaning up IPC input files. Added a chownToContainer() helper function that recursively changes ownership of paths to uid/gid 1000 (the node user that runs inside the container). The function is called after creating both the group sessions directory (.claude) and the group IPC directory (including input subdirectory), ensuring that even though the nanoclaw host process runs as root, all files it creates are accessible to the container's node user. The implementation uses best-effort error handling to gracefully handle edge cases.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "/root/nanoclaw-msbai/src/container-runner.ts"
+    ],
+    "project": "msba-online",
+    "importance": 977,
+    "session_id": "1afcc98b-c9d3-4e3b-bcc4-2559497e6396",
+    "timestamp": 1773555276563
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Implemented YAML-free config parsing to eliminate PyYAML dependency: Rewrote load_excludes() to parse _config.yml with regex instead of yaml.safe_load()",
+    "expected_behavior": "Completely rewrote the load_excludes() function to eliminate the PyYAML dependency that would break deployment on fresh CI runners. The new implementation parses _config.yml line-by-line using regex patterns to extract the exclude list, handling YAML list syntax (- item), stripping quotes, and detecting the end of the exclude block. This approach works reliably for the simple, flat YAML structure in _config.yml without requiring any external packages. The function produces identical output to the yaml.safe_load() version while using only Python's standard library, ensuring the script runs successfully in the GitHub Actions workflow that doesn't install Python dependencies.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "scripts/generate-updates.py"
+    ],
+    "project": "msba-online",
+    "importance": 5271,
+    "session_id": "62139559-f351-473d-8d51-704f902f4743",
+    "timestamp": 1781890733403
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Webhook Channel JID Ownership Excludes Telegram Prefixes: Added tg- prefix exclusion to webhook ownsJid preventing incorrect claim of Telegram message JIDs.",
+    "expected_behavior": "The webhook channel's JID ownership logic was corrected to exclude Telegram-prefixed JIDs, fixing a routing conflict that caused the webhook channel to incorrectly claim ownership of Telegram messages. The ownsJid method now returns true only for JIDs ending with '@msbai' that do not start with 'tg-', ensuring clean separation between email (webhook-email@msbai) and Telegram (tg-msbai@msbai) message routing. This prevents the webhook channel from attempting to send email replies for Telegram messages, eliminating the \"No email metadata found\" warnings and ensuring messages are routed to the appropriate channel based on their actual source.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "/root/nanoclaw-msbai/src/channels/webhook.ts"
+    ],
+    "project": "msba-online",
+    "importance": 1005,
+    "session_id": "204d3cc0-d087-48a6-92c6-b31a54aadb88",
+    "timestamp": 1773586606354
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Course Name Typo Corrected in DECISIONS.md: Fixed BDI 513 reference from \"Business Intelligence with AI\" to correct name \"Data Storytelling\"",
+    "expected_behavior": "Corrected course name typo in DECISIONS.md entry about BDI 513 statistics requirements. The decision entry incorrectly labeled BDI 513 as \"Business Intelligence with AI\" when discussing its minimal stats prerequisites - the actual BDI 513 course name is \"Data Storytelling\". \"Business Intelligence with AI\" is the proposed name for BADM 557 (Gautam's course), not BDI 513 (Ron Guymon's course). This completes the third fix (K3) from the MSBAi Essentials Canvas audit, which identified this as a clean typo requiring correction.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [
+      "discussions/DECISIONS.md"
+    ],
+    "project": "msba-online",
+    "importance": 58461,
+    "session_id": "672d2dc8-05e3-4864-b6a3-36ae814cb5f8",
+    "timestamp": 1781381720478
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added explicit count verification rule to sensor prompt precedence section: New precedence rule instructs sensor to only verify counts against index line, never recount section bodies",
+    "expected_behavior": "Second part of the count-mismatch fix, adding an explicit precedence rule to the sensor's PROMPT_TEMPLATE. This complements the earlier formatActionItemsBlock change by embedding the verification rule directly in the ground-truth precedence section that the sensor model reads. The new rule establishes a clear protocol: for count claims, compare only against the deterministic index line, never manually recount the section bodies. This two-layer approach (formatting the data with warnings + adding an explicit verification rule) maximizes the chance that the sensor model will follow the correct verification procedure and stop generating false positives on action-item counts.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [
+      "src/behaviour-sensor.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 11326,
+    "session_id": "230b4b94-b09c-4fd3-be5d-c18dc6cdbc90",
+    "timestamp": 1781796019238
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Agent error classification system merged to main: New agent-output module distinguishes API failures from content errors for proper retry handling",
+    "expected_behavior": "The nanoclaw-msbai system previously had a critical bug where outbound API errors suppressed retry logic, causing stakeholder replies to be silently lost. The fix introduces a new agent-output module (src/agent-output.ts) that classifies agent error results, distinguishing between transient API failures that should retry and actual content errors that should be handled differently. This classification system ensures that temporary API issues no longer result in lost messages. The implementation includes comprehensive test coverage in src/agent-output.test.ts and updates to existing retry tests in src/group-queue.test.ts. The fix has been merged to the main branch, improving system reliability for stakeholder communications.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/agent-output.ts",
+      "src/agent-output.test.ts",
+      "src/group-queue.test.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 1214,
+    "session_id": "230b4b94-b09c-4fd3-be5d-c18dc6cdbc90",
+    "timestamp": 1781795217863
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Reinforced count source at email composition step in outreach skill: Step 6 now explicitly references counts[owner] from action_item_counts.json to prevent hand-tallying",
+    "expected_behavior": "Strengthened the email-outreach skill by adding a second explicit reference to the authoritative count source at the exact point where the count is inserted into the email body. This reinforces the instruction from step 3 at the critical moment when the agent is composing the email text. By stating \"the exact `counts[owner]` value from `action_item_counts.json` (step 3); never a hand-tally\", the skill ensures the agent doesn't revert to manual counting when filling in the email template. This two-point instruction pattern (load data \u2192 use data) reduces the risk of the agent forgetting to use the pre-computed counts and falling back to its own tallying.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [
+      "container/skills/email-outreach/SKILL.md"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 3215,
+    "session_id": "230b4b94-b09c-4fd3-be5d-c18dc6cdbc90",
+    "timestamp": 1781796403911
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Alert count injection fix merged to main: Fixed alert count injection vulnerability in task scheduler and deployed to production",
+    "expected_behavior": "A security fix addressing alert count injection was successfully merged to main and deployed. The fix primarily modified the task scheduler component, adding 48 lines of code to prevent injection attacks. The branch was merged via fast-forward after all 506 tests passed, ensuring the codebase remains stable. Changes were immediately pushed to the remote repository, completing the deployment of this security fix to production.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/task-scheduler.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 1671,
+    "session_id": "230b4b94-b09c-4fd3-be5d-c18dc6cdbc90",
+    "timestamp": 1781797336255
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed blocking I/O in extractEmailAttachments: Replaced synchronous readFileSync with async fs.promises.readFile to prevent event loop blocking",
+    "expected_behavior": "The extractEmailAttachments function was fixed to use non-blocking async file I/O instead of blocking synchronous reads. The function signature is async Promise but was using fs.readFileSync which blocks the event loop while reading the .eml file from disk. For small files this impact is minimal, but it creates an inconsistency with the function's async contract and with how saveExtraction is correctly implemented using fs.promises.writeFile. The one-line fix changes to await fs.promises.readFile, allowing Node.js to handle other requests while file I/O completes. This ensures the entire extraction pipeline operates asynchronously without blocking, maintaining consistent non-blocking behavior across the module.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/document-extractor.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 2820,
+    "session_id": "cfc5604e-a4d2-4841-ab6f-368362362ebf",
+    "timestamp": 1774486039837
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Added TZ to readEnvFile keys array in config.ts: TZ now loaded from .env file into envConfig object alongside other configuration values",
+    "expected_behavior": "Fixed the first part of the timezone configuration issue by adding 'TZ' to the readEnvFile keys array in src/config.ts. Previously, only 'ASSISTANT_NAME' and 'ASSISTANT_HAS_OWN_NUMBER' were being loaded from the .env file. Now TZ will be read from .env and made available in the envConfig object. This change allows the application to access the TZ=America/Chicago value that exists in the .env file. The TIMEZONE constant definition still needs to be updated to check envConfig.TZ in addition to process.env.TZ to complete the fix.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "src/config.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 2329,
+    "session_id": "c9f17a0c-5926-4d0a-a8be-b45a0fffb23f",
+    "timestamp": 1774482888814
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed host gate pattern to match actual weekly action-item task prompts: Gate now checks approved task ID OR flexible prompt pattern matching alert/review/nudge/check-in",
+    "expected_behavior": "Fixed the Codex P2 blocking issue by updating the needsActionItemCounts gate to match the actual production task prompt. The new pattern uses a two-pronged approach: (1) explicitly check for the approved outreach task ID using isApprovedEmailOutreachTask, ensuring the production task always gets deterministic counts regardless of prompt wording, and (2) fall back to a flexible prompt pattern that matches \"action items\" followed by common trigger words (alert/review/nudge/check-in) within 40 characters. This catches \"Run weekly action item review\" and similar variations. The comment explicitly acknowledges the Codex P2 finding that prevented the original narrow pattern from working in production. The fix ensures the host will actually write action_item_counts.json when the weekly task runs.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "src/task-scheduler.ts"
+    ],
+    "project": "nanoclaw-msbai",
+    "importance": 7407,
+    "session_id": "230b4b94-b09c-4fd3-be5d-c18dc6cdbc90",
+    "timestamp": 1781796506233
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Outlook MCP integration restored by reverting to Legacy Outlook: Switching from New Outlook to Legacy Outlook fixed AppleScript access, enabling email search and retrieval.",
+    "expected_behavior": "The outlook-mcp integration was failing to retrieve any email messages because the user was running New Outlook for Mac, which does not expose the classic AppleScript dictionary that the MCP server relies on. This caused all account queries to return empty results and inbox searches to only see a hollow \"On My Computer\" placeholder with zero messages. The fix was toggling off \"New Outlook\" in the top-right corner to revert to Legacy Outlook, which immediately restored full AppleScript access. After relaunching Legacy Outlook and allowing it to re-sync, the outlook_search_messages query successfully returned Willie Ocasio's recent email threads, confirming the integration now works. This unlocks the ability to pull email context into the ocasio/ repository's open actions, including threads about the #BuildToLearn leadership position, role decisions, and AI-access pilot discussions.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "ocasio",
+    "importance": 1116,
+    "session_id": "45a25e92-15bb-4ff7-ad30-64a184d6efe9",
+    "timestamp": 1781470348355
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed OAuth scope to honor pre-authorization and eliminate admin consent requirement: Changed scope from clientId/.default to clientId/access_as_user across all authentication flows to bypass UIUC admin approval barrier",
+    "expected_behavior": "UniQuick's OAuth authentication was failing with \"Need admin approval\" because the application requested the /.default scope, which tells Entra ID to use previously recorded consent rather than evaluating the current authorization request. This bypassed the app registration's preAuthorizedApplications setting (where the app pre-authorizes itself), forcing UIUC's tenant to require admin consent for custom API scopes. The fix replaces /.default with the named scope /access_as_user across all three authentication flows (token page, admin page, and SDK). The named scope triggers Entra ID to check preAuthorizedApplications, finding the app has pre-authorized itself, and grants access without requiring admin intervention. The GUID-based format (clientId/access_as_user rather than api://clientId/access_as_user) is retained to avoid AADSTS90009 errors that occur when an app requests tokens for its own API using the URI identifier format.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "src/routes/tokenPage.ts",
+      "src/routes/admin.ts",
+      "sdk/src/sdk.ts",
+      "src/routes/tokenPage.ts",
+      "src/routes/admin.ts",
+      "sdk/src/sdk.ts"
+    ],
+    "project": "quick",
+    "importance": 14585,
+    "session_id": "57999d9f-bf8c-4253-892e-7083720bc4b9",
+    "timestamp": 1781216633503
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Config Mocks in Four Test Files by Adding aiCostPerMtok Field: Added aiCostPerMtok: 0.3 to inline Config objects in me.test.ts, entra.test.ts, admin.test.ts, and files.test.ts",
+    "expected_behavior": "Four test files with inline Config mock objects were updated to include the newly-required aiCostPerMtok field. Each file previously had TypeScript compilation errors (TS2741) because the Config interface now requires this field but the test mocks were missing it. The tests/me.test.ts file tests non-devUser authentication flows, tests/entra.test.ts validates JWT verification with Entra ID, tests/admin.test.ts exercises admin permission boundaries, and tests/files.test.ts validates capability-URL upload flows. All were updated with the consistent default value of 0.3 to match both the production default (for gpt-4o-mini) and the shared helpers.ts test fixture. These fixes resolve the remaining TypeScript compilation errors and allow the test suite to pass type checking.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "tests/me.test.ts",
+      "tests/entra.test.ts",
+      "tests/admin.test.ts",
+      "tests/files.test.ts"
+    ],
+    "project": "quick",
+    "importance": 14370,
+    "session_id": "d2e466f0-2a04-413f-adc0-94812a28716a",
+    "timestamp": 1781885177196
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "NPM Package Executable Resolves from Clean Directory: npx uniquick succeeds when run from HOME directory, resolving previous execution error",
+    "expected_behavior": "The previously observed \"could not determine executable to run\" error was resolved by executing npx from the user's HOME directory instead of the project directory. When run from /Users/vishal/code/quick (the project source directory), npx encountered conflicts with local code or configuration that prevented proper package resolution. Running from a clean directory like HOME forces npx to use only the registry-published package, which executes successfully with exit code 0. This confirms that the package.json bin field and executable file are correctly configured in the published package - the issue was environmental interference from the project directory, not a packaging defect.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "quick",
+    "importance": 600,
+    "session_id": "d8a65afe-7492-4a81-b68a-7ba075700aaf",
+    "timestamp": 1781390402551
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed PostgreSQL database creation parameter in provisioning script: Changed --database-name to --name in postgres flexible-server db commands to match Azure CLI 2.87 syntax",
+    "expected_behavior": "The Azure provisioning script had a parameter mismatch in the PostgreSQL database creation commands. The script was using --database-name for both the existence check (az postgres flexible-server db show) and creation (az postgres flexible-server db create), but Azure CLI 2.87 requires --name/-n instead. This caused the provisioning to fail with exit code 2 after successfully creating the PostgreSQL flexible server itself. The fix updates both commands to use the correct --name parameter, allowing the database to be created within the already-provisioned server.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "gotcha"
+    ],
+    "file_paths": [
+      "infra/provision.sh"
+    ],
+    "project": "quick",
+    "importance": 8823,
+    "session_id": "57999d9f-bf8c-4253-892e-7083720bc4b9",
+    "timestamp": 1781213511240
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed duplicate shebang by conditionally applying banner: CLI build preserves existing shebang while MCP build adds one via banner option",
+    "expected_behavior": "The duplicate shebang bug was fixed by differentiating the build configurations for CLI and MCP server. Since cli/uniquick.ts already starts with a shebang line, esbuild preserves it during bundling, so no banner is needed. However, mcp/server.ts has no shebang in the source, so the MCP build explicitly adds one via the banner option. This ensures both output files have exactly one shebang line at the start, allowing them to be executed directly as scripts.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [
+      "npm/build.mjs"
+    ],
+    "project": "quick",
+    "importance": 2751,
+    "session_id": "d8a65afe-7492-4a81-b68a-7ba075700aaf",
+    "timestamp": 1781387628369
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Published Package Missing Executable Configuration: npx execution fails with \"could not determine executable to run\" error",
+    "expected_behavior": "After successfully publishing uniquick@0.1.0 to npm registry, verification testing revealed that the package cannot be executed via npx. The error \"could not determine executable to run\" indicates that npm is unable to identify which file to execute when the package is invoked as a command-line tool. This typically occurs when the package.json is missing a \"bin\" field, the bin field points to a non-existent file, or the referenced file lacks executable permissions. The package downloads successfully from the registry, confirming the publish worked, but the runtime configuration is incomplete for CLI tool usage.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "how-it-works"
+    ],
+    "file_paths": [],
+    "project": "quick",
+    "importance": 891,
+    "session_id": "d8a65afe-7492-4a81-b68a-7ba075700aaf",
+    "timestamp": 1781390392034
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed corrupted CPython distribution by symlinking to complete Python.org lib-dynload: Replaced incomplete bundled lib-dynload with symlink to Python.org framework's complete C extensions",
+    "expected_behavior": "The corrupted bundled CPython distribution was repaired by replacing its incomplete lib-dynload directory with a symlink to the Python.org framework installation's complete lib-dynload. The bundled cpython-3.12-macos-aarch64-none distribution was missing critical C extension modules including math.cpython-312-darwin.so, which caused all GStreamer-dependent apps to crash. By symlinking to /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/lib-dynload, the bundled Python now has access to all 77 standard library C extensions. This includes not just math but also _socket, _ssl, _sqlite3, _hashlib, and all other built-in modules. The original incomplete directory was preserved as lib-dynload.bak for rollback if needed. This workaround should resolve the import failures that prevented the metronome and conversation apps from starting.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "/Users/vishal/Library/Application Support/com.pollen-robotics.reachy-mini/cpython-3.12-macos-aarch64-none/lib/python3.12/lib-dynload",
+      "/Users/vishal/Library/Application Support/com.pollen-robotics.reachy-mini/cpython-3.12-macos-aarch64-none/lib/python3.12/lib-dynload"
+    ],
+    "project": "reachy",
+    "importance": 4005,
+    "session_id": "af9eaca1-e20b-443c-9de4-e087246c8cda",
+    "timestamp": 1773889614404
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Corrected daemon startup flag from invalid --deactivate-audio to --no-media: Fixed unrecognized argument error by using supported --no-media flag to disable robot media backend",
+    "expected_behavior": "Fixed daemon startup failure caused by using unsupported --deactivate-audio flag. The reachy-mini-daemon help output showed available flags, revealing --deactivate-audio does not exist. Corrected startup command to use --no-media flag which disables the robot's media backend (GStreamer-based audio/video), allowing the conversation app to use MacBook's audio interface instead. The daemon now runs successfully as process 44799 in headless mode without media backend, enabling faculty to interact with reachy via room audio while maintaining robot movement capabilities for the MSBAi demonstration.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha"
+    ],
+    "file_paths": [],
+    "project": "reachy",
+    "importance": 1383,
+    "session_id": "b1f7fef5-dd4e-40be-a787-08768eb5828b",
+    "timestamp": 1774624635453
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Installed ddgs package to replace deprecated duckduckgo_search: Installed ddgs version 9.11.4 as replacement for broken duckduckgo_search package",
+    "expected_behavior": "Installed the ddgs package (version 9.11.4) to replace the deprecated and non-functional duckduckgo_search package. The installation completed successfully via uv pip in minimal time. This is the first step in fixing the web search functionality that was returning empty results - the next step will be updating the web_search.py code to import from ddgs instead of duckduckgo_search and potentially adjust the API if there are any differences between the old and new package interfaces.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "reachy",
+    "importance": 1012,
+    "session_id": "861a33d8-7d4f-4993-894f-a6c01c375abf",
+    "timestamp": 1773944025584
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed WCAG accessibility violations in three course assignments: Replaced raw URL link text with descriptive labels and removed non-semantic underline styling across key assignments",
+    "expected_behavior": "Applied three WCAG accessibility fixes to Canvas course assignments that were identified during the course audit. The fixes addressed two common accessibility violations: raw URLs as link text (which are not screen-reader friendly or semantically meaningful) and non-link text styled with underlines (which can confuse users expecting hyperlinks). Each fix used a targeted string replacement pattern to update the assignment HTML description field via Canvas API. The Week 2 and Week 3 fixes improved link accessibility by replacing lengthy URL strings with concise, descriptive labels that communicate the link destination's purpose. The Final Project fix removed decorative underline styling that violated the principle of reserve underlines for interactive elements. All updates completed successfully in a single bulk operation.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed",
+      "pattern"
+    ],
+    "file_paths": [],
+    "project": "sbc511",
+    "importance": 1337,
+    "session_id": "52871da9-cb62-4d95-a2d1-7417f6a8e4b3",
+    "timestamp": 1781223495331
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Resolved Slidev PPTX export by using explicit CLI syntax: Successfully exported presentation to PPTX using @slidev/cli with explicit source file specification",
+    "expected_behavior": "Resolved the PPTX export failure by using the explicit @slidev/cli command path and specifying the source file (slides.md) directly. The key fix was letting Slidev automatically append the .pptx extension rather than including it in the output path, and cleaning up the pre-existing directory conflict. The export now successfully generates a PowerPoint file using Slidev v0.50.0 with the default theme and UnoCSS engine.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "how-it-works",
+      "gotcha"
+    ],
+    "file_paths": [
+      "slides.md"
+    ],
+    "project": "synchrony-datathon-2026",
+    "importance": 887,
+    "session_id": "e93bc169-61a6-4de8-83d3-5f603cfc9df5",
+    "timestamp": 1774803747042
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Prophet date range and capped abandon rate at realistic threshold: Corrected forecast period calculation to ensure full 31-day August coverage and limited abandon rate to 15% maximum",
+    "expected_behavior": "Fixed two critical issues discovered in the first submission generation run. First, the Prophet forecast period calculation used last training date instead of first date, causing Portfolio D to generate only 26 days of August forecasts (1248 rows) instead of the required 31 days (1488 rows). Changed to calculate periods from data start date with explicit filtering to August 31st end date, ensuring all portfolios generate complete month coverage. Second, abandon rate predictions were unrealistically high - Portfolio A reached 60% and B reached 70% - caused by low-volume intervals where statistical noise dominates. Added 15% cap with explanatory comment, treating higher historical values as measurement artifacts rather than predictive signals. This cap aligns with Portfolio D's observed maximum (16.67%) while protecting against the extreme values in A and B that would penalize submission scoring. Both fixes improve forecast quality and ensure submission format compliance.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "what-changed"
+    ],
+    "file_paths": [
+      "generate_submission.py"
+    ],
+    "project": "synchrony-datathon-2026",
+    "importance": 10095,
+    "session_id": "e93bc169-61a6-4de8-83d3-5f603cfc9df5",
+    "timestamp": 1774726814059
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Slidev Server Started with Correct Package Name: Launched Slidev dev server using @slidev/cli scoped package name on port 3030",
+    "expected_behavior": "After installing dependencies and identifying the package name issue, the Slidev development server was restarted using the correct scoped package name `@slidev/cli`. This resolves the npm 404 error that occurred when trying to use the non-existent \"slidev\" package. The server now runs on port 3030 in background mode, with automatic browser opening disabled. The combination of installed dependencies and correct package naming should allow the team065 presentation to be accessible at localhost:3030, fixing the original 404 issue reported by the user.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [],
+    "project": "synchrony-datathon-2026",
+    "importance": 744,
+    "session_id": "48f615c3-db47-446c-851e-4b04becb85a6",
+    "timestamp": 1774796608498
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed GRIT-CART mobile layout to use 2-column grid: Adjusted mobile responsive CSS for CART traits to display in 2 columns with optimized spacing and typography",
+    "expected_behavior": "The GRIT-CART slide's mobile responsive layout was updated to improve presentation on smaller screens. Previously displaying all CART traits in a single column, the layout now uses a 2x2 grid on mobile devices. This change provides better space utilization and maintains visual hierarchy. The card dimensions were refined with tighter padding and a minimum height constraint to ensure consistency. Typography was also adjusted with smaller font sizes for the large letter (28px), trait name (15px), and question text (13px) to fit the more compact mobile layout while maintaining readability.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "/Users/vishal/teaching/talks/uni-high-symposium/index.html",
+      "/Users/vishal/teaching/talks/uni-high-symposium/index.html"
+    ],
+    "project": "talks",
+    "importance": 19228,
+    "session_id": "805859e1-a69c-4e5d-99ab-d1372899bd35",
+    "timestamp": 1774219306223
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Full slides work when inline style blocks and presenter notes removed: Stripping all style tags and HTML comments from complete slides.md results in successful run",
+    "expected_behavior": "The root cause has been narrowed to inline <style> blocks or presenter notes (HTML comments). When both are stripped from the complete slides.md while preserving all other HTML, Tailwind classes, divs, images, and complex layouts, Slidev runs successfully. The crash occurs specifically when inline <style> blocks defining custom CSS (like .text-orange, .shift-tag, .text-blue) are present alongside the styles/index.css file in the styles directory. Earlier tests showed the styles directory alone causes issues, and now we see that inline styles are also problematic. The conflict likely stems from how Slidev processes both custom external stylesheets and inline style blocks simultaneously, possibly creating CSS conflicts, parse errors, or style injection order issues that cause silent crashes.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "gotcha",
+      "how-it-works"
+    ],
+    "file_paths": [
+      "slides.md",
+      "test-nostyle.md"
+    ],
+    "project": "uni-high-symposium",
+    "importance": 1130,
+    "session_id": "e4042b0d-91ba-4335-8ee2-c5302d569ee4",
+    "timestamp": 1775104771550
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed bottom tagline positioning on Shift 1 slide: Tagline now anchored to bottom-left using absolute positioning instead of flexbox auto margin",
+    "expected_behavior": "The \"Shift 1 of 3: Data Entry \u2192 Data Direction\" slide had a positioning issue where the tagline \"The skill is judgment, not execution.\" was not properly anchored to the bottom of the slide. The original implementation used flexbox auto margin (mt-auto mb-4) which did not position the element correctly. The fix replaces this with Slidev's abs-bl utility class (absolute bottom-left positioning) and adds m-10 margin for spacing. The text color was also converted from a reusable CSS class to an inline style since it was only used once, and the unused .text-blue class was removed to clean up the stylesheet.",
+    "category": "bugfix",
+    "tags": [
+      "what-changed",
+      "problem-solution"
+    ],
+    "file_paths": [
+      "/Users/vishal/teaching/talks/uni-high-symposium/slidev/slides.md",
+      "/Users/vishal/teaching/talks/uni-high-symposium/slidev/slides.md"
+    ],
+    "project": "uni-high-symposium",
+    "importance": 11106,
+    "session_id": "e4042b0d-91ba-4335-8ee2-c5302d569ee4",
+    "timestamp": 1775105451002
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Telegram Configuration and Added Global .gitignore for inbox/ Directories: Applied same conditional setup pattern to Telegram channel and added Task 11.5 to prevent inbox files from appearing as untracked in git",
+    "expected_behavior": "Fixed Telegram channel configuration following the same pattern as Gmail fix by replacing ambiguous setup steps with conditional paths based on NanoClaw's actual capabilities. Task 11 Step 3 now checks if NanoClaw provides /add-telegram skill as originally assumed or requires manual YAML configuration with complete example showing bot_token for Bot API authentication, allowed_users array for sender allowlist using numeric Telegram user IDs, and on_message hook. Step 4 eliminates \"Same as Gmail\" vagueness by providing complete TypeScript integration code showing how to extract first line as subject from Telegram message text using split and array indexing, map message.from.first_name with fallback to Unknown string, limit subject to 80 characters, use full message.text as body, and convert Telegram's Unix timestamp (message.date in seconds) to JavaScript Date object by multiplying by 1000 milliseconds. Additionally adds new Task 11.5 addressing minor plan review issue where inbox/ directories created by sync operations appear as untracked files in git status on Work Mac, cluttering repository status output. The fix configures global gitignore by appending inbox/ pattern to ~/.gitignore_global file and setting Git's core.excludesfile configuration option globally so all repositories automatically ignore inbox directories without requiring per-repo .gitignore modifications. Verification step confirms inbox/ no longer appears in git status output. This completes the channel configuration fixes and addresses the identified minor usability issue.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "/Users/vishal/docs/superpowers/plans/2026-03-21-multi-channel-context-ingestion.md"
+    ],
+    "project": "vishal",
+    "importance": 24297,
+    "session_id": "33f229bd-7544-4fc9-a856-6868a9f8f3a6",
+    "timestamp": 1774136317938
+  },
+  {
+    "source": "claude-mem",
+    "task_input": "Fixed Tailscale Hostname Storage to Provide Single Source of Truth: Replaced vague documentation instruction with explicit storage in NANOCLAW_STUDIO environment variable and studio-hostname config file",
+    "expected_behavior": "Fixed critical plan issue identified in subagent review by updating Task 2 Step 5 to provide concrete storage locations for Tailscale hostname instead of vague \"document\" instruction. The original step left implementers to decide between environment variables, config files, or script hardcoding - a design decision that should be resolved in the plan. The fix specifies two storage locations: Work Mac exports NANOCLAW_STUDIO environment variable in ~/.zshrc (used by sync-inbox and other scripts), and Mac Studio creates ~/.config/nanoclaw/studio-hostname file for self-reference. Both use the same placeholder pattern macstudio.XXXXX.ts.net with explicit comment to replace with actual hostname. This establishes a single source of truth pattern that eliminates the ambiguity and prevents implementers from making ad-hoc decisions about hostname storage.",
+    "category": "bugfix",
+    "tags": [
+      "problem-solution",
+      "what-changed"
+    ],
+    "file_paths": [
+      "/Users/vishal/docs/superpowers/plans/2026-03-21-multi-channel-context-ingestion.md"
+    ],
+    "project": "vishal",
+    "importance": 19355,
+    "session_id": "33f229bd-7544-4fc9-a856-6868a9f8f3a6",
+    "timestamp": 1774136227788
+  }
+]

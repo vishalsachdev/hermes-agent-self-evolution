@@ -1,0 +1,19 @@
+{
+  "timestamp": "20260620_100351",
+  "baseline_holdout": 0.533606557377049,
+  "gepa_holdout": 0.8459016393442627,
+  "upskill_holdout": 0.5385245901639347,
+  "gepa_delta": 0.3122950819672137,
+  "upskill_delta": 0.00491803278688574,
+  "gepa_total_cost": 0.702276,
+  "upskill_total_cost": 0.395612,
+  "gepa_time_sec": 1078.7021281719208,
+  "upskill_time_sec": 322.6936411857605,
+  "winner": "GEPA",
+  "margin": 0.30737704918032793,
+  "upskill_stats": {
+    "validated": 16,
+    "failed_after_3": 0,
+    "total_rounds": 19
+  }
+}

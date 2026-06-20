@@ -1,0 +1,39 @@
+{
+  "baseline_score": 0.5750000000000002,
+  "final_score": 0.8549999999999998,
+  "improvement": 0.2799999999999996,
+  "total_cost": 0.6413448,
+  "generations_run": 4,
+  "history": [
+    {
+      "generation": 0,
+      "score": 0.5750000000000002,
+      "skill_len": 1488,
+      "cost": 0.014597999999999998
+    },
+    {
+      "generation": 1,
+      "score": 0.6300000000000001,
+      "skill_len": 7113,
+      "cost": 0.16028520000000002
+    },
+    {
+      "generation": 2,
+      "score": 0.8049999999999995,
+      "skill_len": 8770,
+      "cost": 0.3227696
+    },
+    {
+      "generation": 3,
+      "score": 0.8049999999999995,
+      "skill_len": 8770,
+      "cost": 0.48258199999999996
+    },
+    {
+      "generation": 4,
+      "score": 0.8549999999999998,
+      "skill_len": 8588,
+      "cost": 0.6413448
+    }
+  ]
+}

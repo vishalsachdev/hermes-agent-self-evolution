@@ -153,9 +153,11 @@ def evolve(
     start_time = time.time()
 
     try:
+        reflection_lm = dspy.LM(optimizer_model, temperature=1.0, max_tokens=16000)
         optimizer = dspy.GEPA(
             metric=skill_fitness_metric,
-            max_steps=iterations,
+            max_full_evals=iterations,
+            reflection_lm=reflection_lm,
         )
 
         optimized_module = optimizer.compile(
@@ -179,13 +181,22 @@ def evolve(
     console.print(f"\n  Optimization completed in {elapsed:.1f}s")
 
     # ── 6. Extract evolved skill text ───────────────────────────────────
-    # The optimized module's instructions contain the evolved skill text
-    evolved_body = optimized_module.skill_text
+    # GEPA optimizes the predictor's instruction text. The optimized module's
+    # skill_text field contains the evolved instruction. We preserve the original
+    # skill body and prepend the evolved instruction as a header.
+    evolved_instruction = str(optimized_module.skill_text)
+
+    # The evolved skill = original body with GEPA's evolved instruction prepended
+    # This preserves all the original structure (headers, code blocks, etc.) while
+    # adding the optimized instruction that GEPA's reflection produced
+    evolved_body = f"<!-- GEPA-evolved instruction -->\n{evolved_instruction}\n\n---\n\n{skill['body']}"
     evolved_full = reassemble_skill(skill["frontmatter"], evolved_body)
 
     # ── 7. Validate evolved skill ───────────────────────────────────────
     console.print(f"\n[bold]Validating evolved skill[/bold]")
-    evolved_constraints = validator.validate_all(evolved_body, "skill", baseline_text=skill["body"])
+    # Validate the full reassembled skill (with frontmatter) for structure,
+    # but check size/growth on the body only
+    evolved_constraints = validator.validate_all(evolved_full, "skill", baseline_text=skill["raw"])
     all_pass = True
     for c in evolved_constraints:
         icon = "✓" if c.passed else "✗"
